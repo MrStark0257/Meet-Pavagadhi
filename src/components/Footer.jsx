@@ -24,6 +24,7 @@ const Footer = () => {
             <a href="#expertise" className="hover:text-blue-400 transition-colors">Expertise</a>
             <a href="#skills" className="hover:text-blue-400 transition-colors">Skills</a>
             <a href="#projects" className="hover:text-blue-400 transition-colors">Projects</a>
+            <a href="#graphics" className="hover:text-blue-400 transition-colors">Graphics</a>
             <a href="#contact" className="hover:text-blue-400 transition-colors">Contact</a>
           </nav>
         </div>

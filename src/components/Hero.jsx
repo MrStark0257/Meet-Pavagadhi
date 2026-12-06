@@ -438,12 +438,13 @@ const Hero = () => {
         </div>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-widest text-white/80">
+        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-mono uppercase tracking-widest text-white/80">
           <a href="#home" className="hover:text-cyan-400 transition-colors">Home</a>
           <a href="#about" className="hover:text-cyan-400 transition-colors">About</a>
           <a href="#expertise" className="hover:text-cyan-400 transition-colors">Expertise</a>
           <a href="#skills" className="hover:text-cyan-400 transition-colors">Skills</a>
           <a href="#projects" className="hover:text-cyan-400 transition-colors">Projects</a>
+          <a href="#graphics" className="hover:text-cyan-400 transition-colors">Graphics</a>
           <a href="#contact" className="hover:text-cyan-400 transition-colors">Contact</a>
         </nav>
 
@@ -514,7 +515,7 @@ const Hero = () => {
         {/* Mobile Slide-down Navigation Drawer */}
         {mobileMenuOpen && (
           <div className="absolute top-full left-0 w-full bg-[#050b17]/95 backdrop-blur-2xl border-b border-blue-500/30 p-6 flex flex-col space-y-4 md:hidden z-50 shadow-2xl animate-fadeIn">
-            {['home', 'about', 'expertise', 'skills', 'projects', 'contact'].map((link) => (
+            {['home', 'about', 'expertise', 'skills', 'projects', 'graphics', 'contact'].map((link) => (
               <a
                 key={link}
                 href={`#${link}`}

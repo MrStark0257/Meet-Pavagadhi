@@ -10,6 +10,7 @@ const About = lazy(() => import('./components/About'));
 const Expertise = lazy(() => import('./components/Expertise'));
 const Skills = lazy(() => import('./components/Skills'));
 const Projects = lazy(() => import('./components/Projects'));
+const GraphicDesign = lazy(() => import('./components/GraphicDesign'));
 const Contact = lazy(() => import('./components/Contact'));
 const Footer = lazy(() => import('./components/Footer'));
 
@@ -35,6 +36,7 @@ function App() {
         <Expertise />
         <Skills />
         <Projects />
+        <GraphicDesign />
         <Contact />
         <Footer />
       </Suspense>
