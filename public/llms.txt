@@ -1,0 +1,38 @@
+# Meet Pavagadhi
+
+> 3D animator and web developer from Surat, Gujarat, India, and founder of Nexveda Technology. Builds websites and web apps with React, rigs and animates 3D characters in Maya and Blender, builds games in Unity and Unreal Engine, and does graphic design and video editing. Open to freelance and full-time work.
+
+- Website: https://meet-pavagadhi.vercel.app/
+- Company: Nexveda Technology (https://nexvedatechnology.com/), founder
+- Location: Surat, Gujarat, India (IST, UTC+5:30)
+- Education: B.Sc. Information Technology, Veer Narmad South Gujarat University (2019-2022); 3D animation training at Sanju Design Factory (2021-2022)
+- Contact: haneypavagadhi1234@gmail.com, +91-9824999054, or book a 30-minute call at https://calendly.com/haneypavagadhi1234/30min
+
+## Services
+
+- 3D animation and rigging: character modelling, rigging (including facial rigs), UVs, texturing, keyframe animation and rendering in Autodesk Maya and Blender
+- Websites and web apps: React, Next.js, JavaScript, TypeScript, Tailwind CSS, REST APIs, WordPress themes
+- Game development: rigged characters, environments, physics and gameplay in Unity and Unreal Engine
+- Graphic design and video: logos, posters, social media posts, video ads, promo reels and motion graphics in Photoshop, Illustrator, Premiere Pro and After Effects
+
+## Experience
+
+- Founder, Nexveda Technology (2026 to present): web design and development studio
+- Freelance web developer (2022 to present)
+- Freelance 3D animator (2021 to present)
+- Z click Media (2023 to 2026): motion graphics and video editing for ads
+
+## Projects
+
+- [FETC Official Portal](https://fetc.in/): website for an English test coaching and study abroad centre in Surat (React, Tailwind CSS), 2024
+- [AuraVoyage Tours & Travel](https://mrstark0257.github.io/AuraVoyage-Tours-And-Travel/): travel website with 38 tours, 72 places to stay and a build-your-own package tool (React 19, TypeScript, Tailwind CSS v4)
+- [VERDORA](https://sanchitsharma217-arch.github.io/verdora/): online plant shop (React 19, Tailwind CSS, Framer Motion, Supabase)
+- [AETHER](https://sanchitsharma217-arch.github.io/aether/): minimal tech store with no ads (Next.js 16, React 19, Tailwind CSS v4)
+- [Havenix](https://sanchitsharma217-arch.github.io/Havenix/): architecture and interior design studio website with an interactive 3D scene (Next.js 16, Three.js, React Three Fiber, GSAP)
+- Atelier Vesper: custom WordPress theme for interior design studios, built without a page builder (PHP, GSAP, Lenis)
+- Graphic design for brands including Lakmé, Fabindia, AJIO and Pizza Hut
+
+## Profiles
+
+- GitHub: https://github.com/MrStark0257
+- LinkedIn: https://www.linkedin.com/in/meet-pavagadhi-66087a205/
