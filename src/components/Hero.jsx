@@ -91,7 +91,7 @@ const Hero = () => {
         {/* Bottom Marquee Row */}
         <div className="absolute bottom-[12%] left-0 w-full flex items-center pointer-events-none select-none opacity-10 z-0">
           <div className="flex whitespace-nowrap animate-marquee-slow">
-            {['WEB DEVELOPER // REACT ARCHITECT', 'B.SC. IT // DIGITAL CREATIVE', 'SURAT // INDIA', 'WEB DEVELOPER // REACT ARCHITECT', 'B.SC. IT // DIGITAL CREATIVE', 'SURAT // INDIA'].map((role, idx) => (
+            {['WEB DEVELOPER // REACT', 'B.SC. IT // DIGITAL CREATIVE', 'SURAT // INDIA', 'WEB DEVELOPER // REACT', 'B.SC. IT // DIGITAL CREATIVE', 'SURAT // INDIA'].map((role, idx) => (
               <span key={idx} className="text-[10vw] md:text-[7vw] font-black text-cyan-400 mx-6 md:mx-10 uppercase tracking-tighter mix-blend-overlay">
                 {role} &bull;
               </span>
@@ -106,14 +106,14 @@ const Hero = () => {
         {/* Top Status Badge */}
         <div className="hero-anim-item flex items-center justify-between w-full">
           <div className="inline-flex items-center gap-2 sm:gap-2.5 px-3 sm:px-4 py-1.5 rounded bg-black/80 backdrop-blur-2xl border border-blue-500/40 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-white shadow-[0_0_20px_rgba(59,130,246,0.25)]">
-            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping shadow-[0_0_10px_#00F0FF]"></span>
-            <span className="text-cyan-400 font-bold tracking-wider">MEET OS v2.6</span>
+            <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF]"></span>
+            <span className="text-cyan-400 font-bold tracking-wider">PORTFOLIO</span>
             <span className="text-white/40">|</span>
-            <span className="text-blue-400 font-semibold">SYSTEM ONLINE</span>
+            <span className="text-blue-400 font-semibold">2026</span>
           </div>
           <div className="hidden md:flex items-center gap-2 text-xs font-mono text-white/60 tracking-wider">
             <span className="px-2.5 py-0.5 border border-blue-500/30 rounded bg-black/50 text-blue-400">SURAT, INDIA</span>
-            <span className="px-2.5 py-0.5 border border-cyan-500/30 rounded bg-black/50 text-cyan-300">B.SC. IT SPECIALIST</span>
+            <span className="px-2.5 py-0.5 border border-cyan-500/30 rounded bg-black/50 text-cyan-300">B.SC. IT</span>
           </div>
         </div>
 
@@ -125,7 +125,7 @@ const Hero = () => {
 
             <div className="hero-anim-item flex flex-wrap items-center gap-2.5">
               <span className="px-2.5 py-0.5 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-black text-[10px] sm:text-xs rounded tracking-widest shadow-[0_0_20px_rgba(59,130,246,0.6)] animate-pulse">OPEN TO PROJECTS</span>
-              <span className="text-cyan-400 text-[10px] sm:text-xs font-mono tracking-widest uppercase">// FOUNDER @ NEXVEDA &bull; 3D &amp; WEB ENGINEER</span>
+              <span className="text-cyan-400 text-[10px] sm:text-xs font-mono tracking-widest uppercase">// FOUNDER, NEXVEDA TECHNOLOGY</span>
             </div>
 
             <h1 className="hero-anim-item text-4xl sm:text-6xl md:text-7xl font-black tracking-tighter text-white leading-[0.98] drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)]">
@@ -146,7 +146,7 @@ const Hero = () => {
             </div>
 
             <p className="hero-anim-item text-xs sm:text-sm md:text-base text-white/80 font-light leading-relaxed max-w-md drop-shadow">
-              Founder at <a href="https://nexvedatechnology.com/" target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-2">Nexveda Technology</a>, 3D Animator & Web Developer. Building high-performance web applications, 3D character rigs, and scalable digital platforms.
+              Founder at <a href="https://nexvedatechnology.com/" target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:text-cyan-200 underline underline-offset-2">Nexveda Technology</a>, 3D animator and web developer. I build websites and web apps, and I rig and animate 3D characters.
             </p>
 
             {/* Action Button Set */}
@@ -222,7 +222,7 @@ const Hero = () => {
 
             {/* Top Laser Guideline */}
             <div className="absolute -top-10 left-1/2 -translate-x-1/2 flex flex-col items-center pointer-events-none z-20">
-              <div className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_15px_#00F0FF] animate-ping"></div>
+              <div className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_15px_#00F0FF]"></div>
               <div className="w-[2px] h-8 bg-gradient-to-b from-cyan-400 via-blue-500 to-transparent"></div>
             </div>
 
@@ -245,14 +245,14 @@ const Hero = () => {
 
               {/* Floating Widget 2: Top-Right Status Badge */}
               <div className="absolute -top-3 right-0 sm:-right-6 md:-right-8 z-40 px-3 py-1.5 sm:px-3.5 sm:py-1.5 bg-[#091122]/95 backdrop-blur-2xl border border-blue-500/60 rounded-2xl shadow-[0_10px_30px_rgba(59,130,246,0.3)] flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
-                <span className="text-[9px] sm:text-[10px] font-mono font-bold text-cyan-300 uppercase tracking-widest">MEET OS v2.6</span>
+                <span className="w-2 h-2 rounded-full bg-cyan-400"></span>
+                <span className="text-[9px] sm:text-[10px] font-mono font-bold text-cyan-300 uppercase tracking-widest">SURAT, INDIA</span>
               </div>
 
               {/* Floating Widget 3: Bottom-Right Spec Badge */}
               <div className="absolute -bottom-3 right-0 sm:-right-6 md:-right-8 z-40 px-3.5 py-1.5 sm:px-4 sm:py-2 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-2xl shadow-[0_10px_30px_rgba(0,240,255,0.4)] flex items-center gap-2 text-white font-mono text-[9px] sm:text-[10px] font-bold tracking-widest uppercase">
-                <span>STATUS</span>
-                <span>⚡ ONLINE</span>
+                <span>FOUNDER</span>
+                <span>@ NEXVEDA</span>
               </div>
 
               {/* Electric Neon Cyan & Blue Ambient Glow */}
@@ -311,7 +311,7 @@ const Hero = () => {
                     <div className="text-sm sm:text-base font-black text-white tracking-tight">WHAT I DO</div>
                   </div>
                   <span className="text-[9px] sm:text-[10px] font-mono text-cyan-300 bg-cyan-500/10 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border border-cyan-400/40 font-bold shadow-[0_0_12px_rgba(0,240,255,0.3)]">
-                    ONLINE
+                    3 AREAS
                   </span>
                 </div>
 
@@ -370,8 +370,8 @@ const Hero = () => {
 
         {/* Bottom Cinematic Ticker */}
         <div className="hero-anim-item flex items-center justify-between text-[10px] sm:text-xs font-mono text-white/50 tracking-widest uppercase">
-          <span>ENGINEERED FOR SCALABILITY</span>
-          <span>[ PORTFOLIO RELEASE v2.6 ]</span>
+          <span>SCROLL DOWN TO SEE MY WORK ↓</span>
+          <span>SURAT, GUJARAT</span>
         </div>
       </div>
 

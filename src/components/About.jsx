@@ -71,15 +71,15 @@ const About = () => {
         {/* Section Header */}
         <div className="flex flex-col items-start space-y-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded bg-black/80 backdrop-blur-2xl border border-blue-500/40 text-xs font-mono uppercase tracking-widest text-white shadow-[0_0_20px_rgba(59,130,246,0.2)]">
-            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
-            <span className="text-cyan-400 font-bold">PROTOCOL 01</span>
+            <span className="w-2 h-2 rounded-full bg-cyan-400"></span>
+            <span className="text-cyan-400 font-bold">01</span>
             <span className="text-white/40">|</span>
             <span className="text-blue-400 font-semibold">ABOUT ME</span>
           </div>
           <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-white">
-            CORE ARCHITECTURE <br />
+            WHO I AM <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-300 to-indigo-500 drop-shadow-[0_0_30px_rgba(59,130,246,0.4)]">
-              ORIGIN & SCHEMATICS.
+              & WHAT I&apos;VE DONE.
             </span>
           </h2>
         </div>
@@ -105,12 +105,12 @@ const About = () => {
             </div>
 
             <div className="space-y-5 relative z-10">
-              <h3 className="text-xs font-mono uppercase tracking-widest text-blue-400 font-bold">Cast & Profile</h3>
+              <h3 className="text-xs font-mono uppercase tracking-widest text-blue-400 font-bold">Profile</h3>
               <p className="text-lg md:text-xl font-medium text-white/90 leading-relaxed">
                 Hi, I'm <span className="text-white font-bold drop-shadow">Meet Pavagadhi</span> — Founder at <a href="https://nexvedatechnology.com/" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:text-cyan-300 underline underline-offset-4 decoration-cyan-400/50">Nexveda Technology</a>, 3D Animator, and Web Developer.
               </p>
               <p className="text-sm md:text-base text-white/60 font-light leading-relaxed">
-                With a B.Sc. in IT and mastery across React, modern web architecture, Autodesk Maya, Blender, Unity, and Unreal Engine, I direct client digital engineering at Nexveda Technology while delivering bespoke 3D animations and high-performance web applications worldwide.
+                I studied IT at VNSGU and trained in 3D animation at Sanju Design Factory. Today I run Nexveda Technology, where I build websites and web apps for clients, and I still take on 3D animation and rigging work in Blender and Maya.
               </p>
             </div>
 
@@ -193,10 +193,10 @@ const About = () => {
             <div className="space-y-2 relative z-10 mb-8">
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-blue-400 font-bold">
                 <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                <span>// TRACK RECORD & CORE TOOLSET</span>
+                <span>// EXPERIENCE & TOOLS</span>
               </div>
               <h3 className="text-xl md:text-2xl font-black text-white tracking-tight">
-                Professional Experience & Technical Proficiency
+                Where I&apos;ve Worked
               </h3>
             </div>
 
@@ -224,11 +224,11 @@ const About = () => {
                       </a>
                     </div>
                     <p className="text-xs text-cyan-200/70 font-mono">
-                      Founder & Tech Lead &bull; Digital Engineering Studio & Web Apps
+                      Founder &bull; Web design and development studio
                     </p>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-cyan-400/15 border border-cyan-400/40 text-cyan-300 font-mono text-xs font-bold tracking-wider shrink-0 flex items-center gap-1.5 self-start sm:self-auto shadow-[0_0_10px_rgba(0,240,255,0.25)]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
                     2026 — PRESENT
                   </span>
                 </div>
@@ -240,11 +240,11 @@ const About = () => {
                       <span>Freelance Web Developer</span>
                     </div>
                     <p className="text-xs text-white/50 font-mono">
-                      Full-Stack Architecture, React 19, Modern Responsive UI
+                      Websites and web apps with React and Tailwind
                     </p>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/30 text-cyan-300 font-mono text-xs font-bold tracking-wider shrink-0 flex items-center gap-1.5 self-start sm:self-auto">
-                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
                     2022 — PRESENT
                   </span>
                 </div>
@@ -256,11 +256,11 @@ const About = () => {
                       <span>Freelance 3D Animator</span>
                     </div>
                     <p className="text-xs text-white/50 font-mono">
-                      Character Rigging, Asset Modeling & Animation Pipeline
+                      Character modelling, rigging and animation
                     </p>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-cyan-400/10 border border-cyan-400/30 text-cyan-300 font-mono text-xs font-bold tracking-wider shrink-0 flex items-center gap-1.5 self-start sm:self-auto">
-                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
                     2021 — PRESENT
                   </span>
                 </div>
@@ -272,7 +272,7 @@ const About = () => {
                       <span>Z click Media</span>
                     </div>
                     <p className="text-xs text-white/50 font-mono">
-                      Commercial Motion Graphics & Digital Video Post-Production
+                      Motion graphics and video editing for ads
                     </p>
                   </div>
                   <span className="px-3 py-1 rounded-full bg-white/5 border border-white/15 text-white/60 font-mono text-xs tracking-wider shrink-0 self-start sm:self-auto">
@@ -284,7 +284,7 @@ const About = () => {
               {/* Right Column: Cleanly Aligned Tech Matrix */}
               <div className="lg:col-span-5 p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-4">
                 <div className="text-xs font-mono uppercase tracking-widest text-cyan-400 font-bold flex items-center justify-between">
-                  <span>// SOFTWARE ARSENAL</span>
+                  <span>// SOFTWARE I USE</span>
                   <span className="text-[10px] text-white/40">8 TOOLS</span>
                 </div>
 
@@ -293,11 +293,11 @@ const About = () => {
                     { name: 'Autodesk Maya', cat: '3D Modeling & Rig' },
                     { name: 'Blender', cat: 'Render & Cycles' },
                     { name: 'Unity', cat: 'Real-time Engine' },
-                    { name: 'Unreal Engine', cat: 'Cinematic Visuals' },
-                    { name: 'React', cat: 'Frontend Architecture' },
-                    { name: 'JavaScript', cat: 'Modern ES6+ Logic' },
+                    { name: 'Unreal Engine', cat: 'Real-time 3D' },
+                    { name: 'React', cat: 'Websites & Apps' },
+                    { name: 'JavaScript', cat: 'Web Logic' },
                     { name: 'Photoshop', cat: 'Texture & Graphics' },
-                    { name: 'After Effects', cat: 'Motion & VFX Suite' },
+                    { name: 'After Effects', cat: 'Motion & VFX' },
                   ].map((tech, idx) => (
                     <div
                       key={idx}
@@ -320,7 +320,7 @@ const About = () => {
             <div className="mt-8 pt-5 border-t border-white/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs font-mono text-white/40 relative z-10">
               <span className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
-                DEPLOYED WORLDWIDE &bull; FREELANCE & CONTRACT READY
+                OPEN TO FREELANCE & FULL-TIME WORK
               </span>
               <span className="text-cyan-400/80 font-bold">
                 BASED IN SURAT, INDIA

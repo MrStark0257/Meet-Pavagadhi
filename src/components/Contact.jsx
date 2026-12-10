@@ -21,8 +21,8 @@ const Contact = () => {
   const servicesList = [
     '3D ANIMATION & RIGGING',
     'FULL-STACK WEB DEV',
-    'GAME ASSET INTEGRATION',
-    'VISUAL MEDIA & EDITING'
+    'GAME DEVELOPMENT',
+    'GRAPHIC DESIGN & VIDEO'
   ];
 
   // Lock scroll and handle escape key for Calendly modal
@@ -120,7 +120,7 @@ const Contact = () => {
             <span className="text-white/70">REPLY WITHIN 2 HOURS</span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-[11px] text-white/50 tracking-widest uppercase">
-            <span>LOC: 21.1702° N, 72.8311° E</span>
+            <span>IST (UTC+5:30)</span>
             <span>SURAT, GUJARAT, INDIA</span>
           </div>
         </div>
@@ -148,7 +148,7 @@ const Contact = () => {
               </h2>
             </div>
             <p className="text-white/60 text-xs sm:text-sm font-light max-w-md lg:max-w-xs leading-relaxed border-l-2 border-cyan-400/50 pl-4">
-              Direct connection for 3D animation, game engine projects, web architecture, and video post-production.
+              Tell me what you need: a website, 3D animation, a game or a video. I usually reply within 2 hours.
             </p>
           </div>
 
@@ -178,7 +178,7 @@ const Contact = () => {
                   </div>
                   <div className="overflow-hidden">
                     <span className="text-[10px] font-mono text-cyan-300 uppercase tracking-widest block font-bold flex items-center gap-1.5">
-                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
                       CALENDLY // 1-ON-1
                     </span>
                     <span className="text-sm font-black text-white group-hover:text-cyan-300 transition-colors block leading-tight">
@@ -311,10 +311,10 @@ const Contact = () => {
                 <div className="flex items-center gap-2.5 text-white/90">
                   <span className="text-cyan-400 font-bold flex items-center gap-1.5">
                     <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-                    INSTANT CONSULTATION
+                    PREFER TO TALK?
                   </span>
                   <span className="text-white/30 hidden sm:inline">|</span>
-                  <span className="text-white/60 text-[11px] sm:text-xs">Lock a 30-min Google Meet session directly</span>
+                  <span className="text-white/60 text-[11px] sm:text-xs">Book a 30-minute Google Meet call</span>
                 </div>
                 <button
                   type="button"
@@ -492,7 +492,7 @@ const Contact = () => {
               <div className="flex items-center gap-2.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF] animate-pulse"></span>
                 <span className="text-xs font-mono font-bold text-white/90 uppercase tracking-widest">
-                  BOOK A CALL <span className="text-cyan-400">//</span> 30-MIN 1-ON-1 CONSULTATION
+                  BOOK A CALL <span className="text-cyan-400">//</span> 30 MINUTES
                 </span>
               </div>
 
@@ -503,7 +503,7 @@ const Contact = () => {
                   rel="noopener noreferrer"
                   className="hidden sm:flex items-center gap-1.5 text-xs font-mono text-cyan-300 hover:text-white px-3 py-1 rounded-lg bg-cyan-500/10 border border-cyan-400/30 transition-colors"
                 >
-                  <span>DIRECT TAB</span>
+                  <span>OPEN IN NEW TAB</span>
                   <span>↗</span>
                 </a>
                 <button
@@ -531,7 +531,7 @@ const Contact = () => {
             {/* Modal Footer Bar */}
             <div className="px-6 py-3 bg-[#0a1426] border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-white/50">
               <span>POWERED BY CALENDLY</span>
-              <span className="text-cyan-400 font-bold">INSTANT GOOGLE MEET CONFIRMATION</span>
+              <span className="text-cyan-400 font-bold">YOU GET A GOOGLE MEET LINK BY EMAIL</span>
             </div>
           </div>
         </div>

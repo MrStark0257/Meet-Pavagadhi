@@ -8,30 +8,30 @@ const expertiseData = [
   {
     number: "01",
     title: "3D Animation & Rigging",
-    text: "High-precision 3D character modeling, facial & biped rigging, UV unwrapping, motion keyframing, and production-ready rendering for films, commercials, and games.",
-    tag: "3D ART & ANIMATION PIPELINE",
-    deliverables: ["Character Rigging & Skinning", "Maya & Blender 3D", "UV Unwrapping & Texturing", "Keyframe Animation Cycles"]
+    text: "I model, rig and animate 3D characters in Maya and Blender, including facial rigs, UVs and textures, and render them ready for films, ads and games.",
+    tag: "3D ANIMATION",
+    deliverables: ["Character Rigging & Skinning", "Maya & Blender 3D", "UV Unwrapping & Texturing", "Keyframe Animation"]
   },
   {
     number: "02",
-    title: "Full-Stack Web Architecture",
-    text: "Designing and deploying responsive, high-performance web applications, interactive UI frameworks, REST API integrations, and optimized web platforms.",
-    tag: "WEB ENGINEERING & REACT",
-    deliverables: ["React.js & Modern JS", "Responsive UI Architecture", "REST API Integration", "Tailwind & Web Performance"]
+    title: "Websites & Web Apps",
+    text: "I design and build websites and web apps with React that load fast, work on every phone and connect to the APIs and tools you already use.",
+    tag: "WEB DEVELOPMENT",
+    deliverables: ["React & JavaScript", "Mobile-friendly Design", "REST API Integration", "Fast-loading Pages"]
   },
   {
     number: "03",
-    title: "Game Development & Engines",
-    text: "Integrating real-time 3D animation rigs, environment layout, physics collision, and interactive gameplay mechanics into Unity and Unreal Engine pipelines.",
-    tag: "GAME ENGINES & REAL-TIME 3D",
-    deliverables: ["Unity & Unreal Engine", "Real-Time 3D Asset Rigs", "Environment Assembly", "Low-Poly Optimization"]
+    title: "Game Development",
+    text: "I bring rigged 3D characters and environments into Unity and Unreal Engine, set up physics and collisions, and build the gameplay.",
+    tag: "UNITY & UNREAL",
+    deliverables: ["Unity & Unreal Engine", "Game-ready Character Rigs", "Level & Environment Setup", "Low-poly Models"]
   },
   {
     number: "04",
-    title: "Graphic Design & Post-Production",
-    text: "Producing cinematic video commercials, motion graphics, promo reels, brand identity suites, and visual marketing collateral across Adobe Creative Cloud.",
-    tag: "POST-PRODUCTION & VISUAL SUITE",
-    deliverables: ["Premiere Pro & After Effects", "Photoshop & Illustrator", "Brand Identity Systems", "Cinematic Motion Graphics"]
+    title: "Graphic Design & Video",
+    text: "I edit video ads and promo reels, make motion graphics, and design logos, posters and social media posts in Adobe tools.",
+    tag: "DESIGN & VIDEO",
+    deliverables: ["Premiere Pro & After Effects", "Photoshop & Illustrator", "Logos & Brand Identity", "Motion Graphics"]
   }
 ];
 
@@ -157,20 +157,20 @@ const Expertise = () => {
       <div className="relative z-20 max-w-7xl mx-auto w-full flex flex-col md:flex-row md:items-end justify-between gap-3 sm:gap-6 pb-2 sm:pb-4 border-b border-blue-500/20 pt-1 sm:pt-4 flex-shrink-0">
         <div className="space-y-1 sm:space-y-2 max-w-xl">
           <div className="inline-flex items-center gap-2 px-3 sm:px-4 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-cyan-400 shadow-[0_0_20px_rgba(59,130,246,0.2)]">
-            <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-cyan-400 animate-ping shadow-[0_0_10px_#00F0FF]"></span>
-            <span className="text-cyan-400 font-bold">PROTOCOL 02</span>
+            <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF]"></span>
+            <span className="text-cyan-400 font-bold">02</span>
             <span className="text-white/40">|</span>
-            <span className="text-blue-400 font-semibold">SPECIALIZATIONS & SERVICES</span>
+            <span className="text-blue-400 font-semibold">SERVICES</span>
           </div>
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-black text-white tracking-tight leading-tight">
-            DOMAINS OF EXPERTISE <br />
+            WHAT I CAN <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-300 to-indigo-500 drop-shadow-[0_0_30px_rgba(59,130,246,0.4)]">
-              & CREATIVE SERVICES.
+              DO FOR YOU.
             </span>
           </h2>
         </div>
         <p className="text-white/75 text-[11px] sm:text-xs md:text-sm font-light leading-relaxed max-w-xs border-l-2 border-cyan-400/40 pl-3 md:pl-4 line-clamp-2 md:line-clamp-none">
-          Comprehensive engineering & creative solutions — bridging 3D digital art, game engine architecture, full-stack web applications, and video post-production.
+          3D animation, games, websites and video. Four kinds of work, one person to talk to.
         </p>
       </div>
 
@@ -241,8 +241,8 @@ const Expertise = () => {
 
       {/* Footer Ticker Indicator (Hidden on mobile to prevent overlapping) */}
       <div className="relative z-20 max-w-7xl mx-auto w-full hidden md:flex items-center justify-between text-xs font-mono text-white/40 tracking-widest uppercase pointer-events-none pb-4 flex-shrink-0">
-        <span>MEET PAVAGADHI SPECIALIZATION MATRIX</span>
-        <span>CORE DOMAINS 01-04</span>
+        <span>SERVICES</span>
+        <span>4 AREAS</span>
       </div>
 
     </section>

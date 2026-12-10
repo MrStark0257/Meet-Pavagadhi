@@ -19,18 +19,18 @@ const projectsData = [
     id: 'fetc-portal',
     title: 'FETC Official Portal',
     category: 'Web Development',
-    subtitle: 'Foreign English Testing Capital & Study Abroad Platform',
+    subtitle: 'Website for an English test coaching and study abroad centre in Surat',
     badge: 'LIVE PRODUCTION',
     clientTag: '2024 • CLIENT WORK',
-    description: 'Designed and developed the official single-page web portal for Foreign English Testing Capital (FETC), Surat. Showcases global exam training catalogs (IELTS, PTE, TOEFL, SELT, GRE, GMAT), international study abroad guides, and student lead intake pipelines.',
-    fullDescription: 'FETC (Foreign English Testing Capital) is an authorized English examination, training, and global study abroad consultancy headquartered in Surat, Gujarat. Engineered with a responsive Single Page Architecture (SPA), the platform features modern interactive layouts, modular course navigation, foreign university destination directories, streamlined visa counseling intake forms, and high-performance cross-device styling.',
+    description: 'Official website for FETC, an English test coaching and study abroad centre in Surat. Students can see every course (IELTS, PTE, TOEFL, SELT, GRE, GMAT), read guides for each country and send an enquiry.',
+    fullDescription: 'FETC (Foreign English Testing Capital) trains students for English exams and helps them apply to universities abroad. I designed and built their website as a single-page React app. It lists every course, has a guide for each study destination, and sends counselling and visa enquiries straight to their team. It is built mobile-first, so it works on any phone or laptop.',
     image: fetcImg,
-    tags: ['React', 'JavaScript', 'Tailwind CSS', 'SPA Architecture', 'Responsive UI'],
+    tags: ['React', 'JavaScript', 'Tailwind CSS', 'Single Page App', 'Responsive'],
     highlights: [
-      'Interactive exam coaching directories (IELTS, PTE, TOEFL, SELT, GRE, GMAT)',
-      'Global study abroad guides for UK, USA, Canada, Australia, Europe & more',
-      'High-conversion student consultation & admission inquiry intake workflows',
-      'Ultra-responsive mobile-first design with modern component hierarchy'
+      'Course pages for IELTS, PTE, TOEFL, SELT, GRE and GMAT',
+      'Study abroad guides for the UK, USA, Canada, Australia, Europe and more',
+      'Enquiry and admission forms that go straight to the team',
+      'Mobile-first layout that works on every screen size'
     ],
     liveUrl: 'https://fetc.in/',
     year: '2024'
@@ -39,18 +39,18 @@ const projectsData = [
     id: 'auravoyage-platform',
     title: 'AuraVoyage Tours & Travel',
     category: 'Web Development',
-    subtitle: 'Curated Tours, 1★–5★ Accommodations & Custom Travel Studio',
+    subtitle: 'Tour packages, hotels and a build-your-own trip tool',
     badge: 'LIVE WEB APP',
     clientTag: '2026 • PRODUCTION',
-    description: 'Engineered a modern luxury tours and hospitality web platform built with React 19, TypeScript, and Tailwind CSS v4. Features 38 curated itineraries, 72 handpicked 1★ to 5★ accommodations, fine dining reservations, bespoke Custom Package Studio, and real-time currency conversions.',
-    fullDescription: 'AuraVoyage is an all-in-one, ultra-fast, and minimalist luxury travel web platform built with React 19, TypeScript, Vite 8, and Tailwind CSS v4. Featuring 38 curated multi-day tour itineraries across India and the globe, 72 handpicked 1★ to 5★ accommodations (from backpacker hostels to grand heritage palaces), 64 Michelin restaurants and mountain cafes, an interactive Custom Package Studio with live dynamic quoting, real-time multi-currency conversion, and an engine-level dual-layer navigation architecture ensuring 100% precision on desktop, tablet, and mobile browsers.',
+    description: 'A travel website built with React 19, TypeScript and Tailwind CSS v4. It has 38 tour itineraries, 72 places to stay from hostels to 5★ hotels, restaurant bookings, and a tool to build your own package with live prices in your currency.',
+    fullDescription: 'AuraVoyage is a travel website for trips in India and abroad. It lists 38 multi-day tours, 72 places to stay (from backpacker hostels to heritage palaces) and 64 restaurants and cafes. In the Custom Package Studio, visitors pick what they want and the price updates straight away, in their own currency. The menu is built separately for phone and desktop so it is easy to use on both. Built with React 19, TypeScript, Vite 8 and Tailwind CSS v4.',
     image: auraVoyageImg,
     tags: ['React 19', 'TypeScript', 'Tailwind CSS v4', 'Vite 8', 'Lucide Icons'],
     highlights: [
-      '38 Curated multi-day tour itineraries across domestic and international destinations',
-      '72 Handpicked accommodations spanning backpacker hostels to 5★ luxury heritage palaces',
-      '64 Michelin restaurants, mountain cafes, and fine dining reservations',
-      'Interactive Custom Package Studio with real-time dynamic pricing & multi-currency converter'
+      '38 multi-day tours in India and abroad',
+      '72 places to stay, from hostels to 5★ heritage palaces',
+      '64 restaurants and cafes with table booking',
+      'Build-your-own package with live pricing and currency conversion'
     ],
     liveUrl: 'https://mrstark0257.github.io/AuraVoyage-Tours-And-Travel/',
     year: '2026'
@@ -59,18 +59,18 @@ const projectsData = [
     id: 'verdora-maison',
     title: 'VERDORA Botanical Maison',
     category: 'E-Commerce',
-    subtitle: 'Luxury Botanical E-Commerce Experience & Living Flora Showcase',
+    subtitle: 'Online plant shop',
     badge: 'LIVE STOREFRONT',
     clientTag: '2026 • PRODUCTION',
-    description: 'Engineered a luxury botanical e-commerce maison and living flora showcase with React 19, Tailwind CSS, and Framer Motion. Features custom botanical design tokens, animated product interactions, Supabase backend integration, and an elegant shopping cart workflow.',
-    fullDescription: 'VERDORA is an agency-grade luxury botanical e-commerce maison and living flora showcase designed to demonstrate high-aesthetic UI/UX design, custom design tokens, and frontend engineering excellence. Built with React 19, Tailwind CSS, Framer Motion, and Supabase, it features an interactive botanical catalog, dynamic plant care specifications, fluid drawer-based cart management, micro-interactions, and responsive layout architecture.',
+    description: 'An online plant shop built with React 19, Tailwind CSS and Framer Motion, with Supabase as the backend. Visitors can browse and filter plants, read care guides and check out from a slide-out cart.',
+    fullDescription: 'VERDORA is a plant shop where the focus is on design: a dark, earthy colour palette, clean product pages and small animations that make browsing feel smooth. Each plant has its own care guide, and the cart opens as a side drawer so you never leave the page. Built with React 19, Tailwind CSS, Framer Motion and Supabase.',
     image: verdoraImg,
     tags: ['React 19', 'Tailwind CSS', 'Framer Motion', 'Supabase', 'Vite', 'Lucide Icons'],
     highlights: [
-      'Agency-grade botanical design tokens with organic dark aesthetic',
-      'Interactive living flora catalog with dynamic species filtering and care guides',
-      'Fluid cart management, checkout drawer, and Supabase integration',
-      'Smooth 60FPS Framer Motion page reveals and product interaction animations'
+      'Dark, earthy design with its own colours and type styles',
+      'Plant catalogue with filters and a care guide for each plant',
+      'Slide-out cart and checkout, backed by Supabase',
+      'Smooth page and product animations with Framer Motion'
     ],
     liveUrl: 'https://sanchitsharma217-arch.github.io/verdora/',
     year: '2026'
@@ -79,18 +79,18 @@ const projectsData = [
     id: 'aether-exchange',
     title: 'AETHER // Universal Exchange',
     category: 'E-Commerce',
-    subtitle: 'Canonical Anti-Amazon Platform & Modern Swiss Luxury Tech',
+    subtitle: 'Tech store with no ads and no clutter',
     badge: 'LIVE PLATFORM',
     clientTag: '2026 • PRODUCTION',
-    description: 'Architected a modern Swiss minimalist luxury tech e-commerce platform built with Next.js 16, React 19, and Tailwind CSS v4. Replaces ad-diluted marketplace paradigms with canonical curation, instantaneous Turbopack rendering, and fluid motion design.',
-    fullDescription: 'AETHER Universal Exchange is a high-concept anti-Amazon digital commerce architecture engineered with Next.js 16 (Turbopack), React 19, TypeScript, and Tailwind CSS v4. Designed around Swiss modernist design principles, AETHER eliminates promotional noise, low-quality third-party clutter, and disposability loops by delivering verified, curated hardware artifacts with fluid micro-interactions, dark aesthetic UI hierarchy, and extreme responsiveness.',
+    description: 'A minimal online store for tech products, built with Next.js 16, React 19 and Tailwind CSS v4. The idea is the opposite of a big marketplace: no ads, no sponsored listings, just a short list of chosen products.',
+    fullDescription: 'AETHER is an online store that only shows a short, chosen list of products. There are no ads, no "recommended for you" rows and no third-party sellers. The design borrows from Swiss print design: black and white, strong type and lots of space. Built with Next.js 16 (App Router and Turbopack), React 19, TypeScript and Tailwind CSS v4.',
     image: aetherImg,
     tags: ['Next.js 16', 'React 19', 'TypeScript', 'Tailwind CSS v4', 'Framer Motion', 'Turbopack'],
     highlights: [
-      'Canonical Anti-Amazon philosophy: Zero ads, zero algorithmic clutter, curated archive',
-      'Next.js 16 App Router with Turbopack for near-instant client transitions',
-      'Monochrome Swiss typography, high-contrast dark aesthetic, and sharp micro-interactions',
-      'Interactive product catalog archive with multi-tier specifications'
+      'No ads and no sponsored listings, only chosen products',
+      'Next.js 16 App Router with Turbopack for fast page changes',
+      'Black-and-white Swiss-style design with simple, sharp animations',
+      'Product catalogue with detailed specs for each item'
     ],
     liveUrl: 'https://sanchitsharma217-arch.github.io/aether/',
     year: '2026'
@@ -99,18 +99,18 @@ const projectsData = [
     id: 'havenix-studio',
     title: 'Havenix Architectural Studio',
     category: '3D & Architecture',
-    subtitle: 'Interactive 3D Architectural & Luxury Interior Design Portfolio',
+    subtitle: 'Website for an architecture and interior design studio, with 3D',
     badge: 'LIVE 3D WEB APP',
     clientTag: '2026 • PRODUCTION',
-    description: 'Engineered an immersive architectural and interior design web application combining Next.js 16, Three.js, React Three Fiber, GSAP, and Lenis smooth scrolling. Features an interactive 3D WebGL hero canvas and luxury editorial layouts.',
-    fullDescription: 'Havenix is a state-of-the-art architectural & interior design portfolio platform built with Next.js 16, React 19, Three.js (@react-three/fiber & drei), GSAP, Lenis inertia scrolling, and Tailwind CSS v4. It delivers a museum-grade visual experience with an interactive WebGL 3D hero scene, staggered GSAP reveal triggers, buttery-smooth momentum scrolling, and bespoke editorial project showcases.',
+    description: 'A website for an architecture and interior design studio, built with Next.js 16, Three.js, React Three Fiber, GSAP and Lenis. The home page opens with an interactive 3D scene.',
+    fullDescription: 'Havenix is a portfolio site for an architecture and interior design studio. The home page opens with an interactive 3D scene made with Three.js and React Three Fiber. Further down, projects are shown with large full-width photos, and text and images slide in as you scroll (GSAP). Lenis keeps the scrolling smooth. Built with Next.js 16, React 19 and Tailwind CSS v4.',
     image: havenixImg,
     tags: ['Next.js 16', 'React 19', 'Three.js / R3F', 'GSAP', 'Lenis Scroll', 'Tailwind CSS v4'],
     highlights: [
-      'Interactive WebGL 3D Hero environment powered by Three.js & React Three Fiber',
-      'Ultra-smooth inertia momentum scrolling driven by Lenis',
-      'Cinematic GSAP scroll-triggered text and gallery reveal choreographies',
-      'Museum-grade luxury architectural project showcases with full-bleed imagery'
+      'Interactive 3D scene on the home page (Three.js, React Three Fiber)',
+      'Smooth scrolling with Lenis',
+      'Text and gallery animations on scroll with GSAP',
+      'Project pages with large, full-width photos'
     ],
     liveUrl: 'https://sanchitsharma217-arch.github.io/Havenix/',
     year: '2026'
@@ -119,18 +119,18 @@ const projectsData = [
     id: 'atelier-vesper',
     title: 'Atelier Vesper',
     category: 'WordPress & CMS',
-    subtitle: 'Architectural Interior Design WordPress Theme & Spatial Studio',
+    subtitle: 'WordPress theme for interior design studios',
     badge: 'LIVE THEME',
     clientTag: '2026 • WORDPRESS',
-    description: 'Engineered a bespoke, editorial WordPress theme crafted for interior design studios, architectural practices, and spatial curators. Built with zero page-builder dependencies, it pairs warm architectural aesthetics with silky-smooth Lenis motion choreography, custom post types, and native project specifications.',
-    fullDescription: 'Atelier Vesper is a high-end, editorial WordPress theme and digital spatial portfolio engineered for interior architecture practices and design ateliers. Built with a modern warm architectural design system, native custom post types (vesper_project) with custom project specifications (location, area, materials), zero heavy page-builder dependencies, Lenis inertia scrolling, GSAP ScrollTrigger parallax, and a zero-plugin consultation inquiry pipeline.',
+    description: 'A custom WordPress theme for interior design and architecture studios. No page builder: it is hand-written PHP, CSS and JavaScript, with a custom post type for projects and smooth scroll animations.',
+    fullDescription: 'Atelier Vesper is a WordPress theme I wrote from scratch, without Elementor or any other page builder, so it stays fast and easy to manage. Studios add each project as its own post with location, area and materials. It has warm colours, magazine-style typography, smooth scrolling (Lenis) and parallax effects (GSAP ScrollTrigger). The enquiry form works without any plugin.',
     image: atelierVesperImg,
     tags: ['WordPress 6.0+', 'PHP 8.2', 'GSAP ScrollTrigger', 'Lenis Smooth Scroll', 'theme.json', 'CSS3 & Vanilla JS'],
     highlights: [
-      'Warm architectural design system with editorial typography & curtain reveals',
-      'Native Portfolio Spaces Custom Post Type (vesper_project) with project spec meta boxes',
-      'Silky-smooth inertia scrolling powered by Lenis and GSAP ScrollTrigger parallax',
-      'Built-in consultation inquiry form handler with nonce verification & honeypot spam guard'
+      'Warm, magazine-style design with page-reveal animations',
+      'Custom Projects post type with location, area and materials fields',
+      'Smooth scrolling (Lenis) and parallax (GSAP ScrollTrigger)',
+      'Built-in enquiry form with spam protection (nonce check and honeypot)'
     ],
     liveUrl: 'https://past-table.localsite.io',
     demoCredentials: {
@@ -213,13 +213,13 @@ const Projects = () => {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-950/40 backdrop-blur-md border border-cyan-400/40 text-xs font-mono uppercase tracking-widest text-cyan-300 shadow-[0_0_15px_rgba(0,240,255,0.2)]">
               <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#00F0FF] animate-pulse"></span>
-              <span>// SELECTED WORK &bull; PRODUCTION PORTFOLIO</span>
+              <span>// SELECTED WORK</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight leading-tight">
               FEATURED WORK <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-300 to-indigo-400 drop-shadow-[0_0_30px_rgba(59,130,246,0.5)]">
-                ENGINEERED EXHIBITS.
+                LIVE WEBSITES.
               </span>
             </h2>
           </div>
@@ -227,11 +227,11 @@ const Projects = () => {
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 text-xs font-mono text-white/60">
             <div className="px-4 py-2 rounded-xl bg-[#080f20]/80 border border-blue-500/30 flex items-center gap-2">
               <span className="text-cyan-400 font-bold">{projectsData.length}</span>
-              <span>LIVE PRODUCTION WORK</span>
+              <span>LIVE PROJECTS</span>
             </div>
             <div className="px-4 py-2 rounded-xl bg-[#080f20]/80 border border-cyan-400/30 flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-              <span className="text-emerald-300 font-bold">OPERATIONAL</span>
+              <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span className="text-emerald-300 font-bold">ALL LIVE</span>
             </div>
           </div>
         </div>
@@ -393,18 +393,18 @@ const Projects = () => {
               className="rounded-3xl bg-[#050b17]/60 border border-dashed border-cyan-400/30 p-8 flex flex-col justify-between items-center text-center space-y-6 hover:border-cyan-400/60 transition-colors"
             >
               <div className="w-16 h-16 rounded-2xl bg-cyan-500/10 border border-cyan-400/30 flex items-center justify-center text-cyan-400 shadow-[0_0_25px_rgba(0,240,255,0.2)]">
-                <span className="w-3 h-3 rounded-full bg-cyan-400 animate-ping"></span>
+                <span className="w-3 h-3 rounded-full bg-cyan-400"></span>
               </div>
 
               <div className="space-y-2">
                 <div className="text-[10px] font-mono text-cyan-400 uppercase tracking-widest font-bold">
-                  // MORE PROJECTS COMING SOON
+                  // IN PROGRESS
                 </div>
                 <h3 className="text-lg font-bold text-white">
-                  More Exhibits Loading...
+                  More work coming soon
                 </h3>
                 <p className="text-xs text-white/50 font-light leading-relaxed max-w-xs">
-                  Additional productions across 3D Animation, Game Systems, and Video Editing are currently being classified.
+                  My 3D animation, game and video work will be added here soon.
                 </p>
               </div>
 
@@ -412,7 +412,7 @@ const Projects = () => {
                 href="#contact"
                 className="px-5 py-2.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-cyan-400/50 hover:bg-cyan-500/10 text-xs font-mono text-cyan-300 hover:text-white uppercase tracking-wider transition-all"
               >
-                REQUEST CUSTOM DEMO →
+                START A PROJECT →
               </a>
             </motion.div>
           </AnimatePresence>
@@ -420,12 +420,12 @@ const Projects = () => {
 
         {/* Bottom Note */}
         <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-white/40 uppercase tracking-widest">
-          <p>// PRODUCTION PORTFOLIO &bull; DESIGNED & CODED BY MEET PAVAGADHI</p>
+          <p>// DESIGNED & BUILT BY MEET PAVAGADHI</p>
           <a 
             href="#contact" 
             className="text-cyan-400 hover:text-white transition-colors flex items-center gap-1.5"
           >
-            <span>COMMISSION CUSTOM PROJECT</span>
+            <span>HAVE A PROJECT IN MIND?</span>
             <span>→</span>
           </a>
         </div>
@@ -460,7 +460,7 @@ const Projects = () => {
                 <div className="flex items-center gap-2.5">
                   <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF] animate-pulse"></span>
                   <span className="text-xs font-mono font-bold text-white/90 uppercase tracking-widest">
-                    PROJECT ARCHITECTURE <span className="text-cyan-400">//</span> {selectedProject.title}
+                    PROJECT DETAILS <span className="text-cyan-400">//</span> {selectedProject.title}
                   </span>
                 </div>
 
@@ -503,7 +503,7 @@ const Projects = () => {
                         className="px-3.5 py-1.5 rounded-xl bg-cyan-500/20 border border-cyan-400/50 text-xs font-mono text-cyan-300 font-bold hover:bg-cyan-500/30 transition-colors flex items-center gap-1.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                        <span>LIVE PLATFORM ↗</span>
+                        <span>VISIT SITE ↗</span>
                       </a>
                     )}
                   </div>
@@ -513,7 +513,7 @@ const Projects = () => {
                 {selectedProject.demoCredentials && (
                   <div className="p-4 rounded-2xl bg-gradient-to-r from-amber-950/40 via-yellow-950/20 to-amber-950/40 border border-amber-400/50 shadow-[0_0_25px_rgba(251,191,36,0.15)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div className="flex items-center gap-2.5">
-                      <span className="w-2.5 h-2.5 rounded-full bg-amber-400 animate-ping"></span>
+                      <span className="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
                       <div>
                         <span className="text-xs font-mono font-bold text-amber-300 uppercase tracking-widest block">
                           🔒 LIVE DEMO LOGIN CREDENTIALS
@@ -537,7 +537,7 @@ const Projects = () => {
                 {/* Subtitle & Deep Description */}
                 <div className="space-y-3">
                   <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest font-bold">
-                    // SPECIFICATION & ARCHITECTURE OVERVIEW
+                    // ABOUT THE PROJECT
                   </div>
                   <p className="text-sm sm:text-base text-white/80 font-light leading-relaxed">
                     {selectedProject.fullDescription}
@@ -547,7 +547,7 @@ const Projects = () => {
                 {/* Technical Highlights Checklist */}
                 <div className="space-y-3 pt-2">
                   <div className="text-xs font-mono text-cyan-400 uppercase tracking-widest font-bold">
-                    // KEY ARCHITECTURAL ACHIEVEMENTS
+                    // WHAT IT INCLUDES
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     {selectedProject.highlights.map((highlight, idx) => (
@@ -595,7 +595,7 @@ const Projects = () => {
                       rel="noopener noreferrer"
                       className="px-6 py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-mono text-xs font-bold uppercase tracking-wider transition-all duration-300 shadow-[0_0_20px_rgba(0,240,255,0.4)] flex items-center gap-2 hover:scale-105"
                     >
-                      <span>VISIT LIVE PLATFORM</span>
+                      <span>VISIT LIVE SITE</span>
                       <span>↗</span>
                     </a>
                   )}
@@ -613,7 +613,7 @@ const Projects = () => {
                   onClick={handleCloseModal}
                   className="px-5 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-white/60 hover:text-white font-mono text-xs font-bold uppercase tracking-wider transition-colors"
                 >
-                  DISMISS
+                  CLOSE
                 </button>
               </div>
 

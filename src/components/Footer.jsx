@@ -93,7 +93,7 @@ const Footer = () => {
         {/* Bottom Copyright & Cinematic Tagline */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 pt-6 border-t border-white/5 text-[11px] font-mono text-white/40 uppercase tracking-widest">
           <p>&copy; {new Date().getFullYear()} Meet Pavagadhi. All Rights Reserved.</p>
-          <p className="text-cyan-400/80">AVAILABLE WORLDWIDE &bull; BUILT WITH REACT & TAILWIND CSS</p>
+          <p className="text-cyan-400/80">DESIGNED & BUILT BY ME WITH REACT & TAILWIND CSS</p>
         </div>
 
       </div>

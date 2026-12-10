@@ -37,8 +37,8 @@ const graphicFolders = [
     id: 'brand-campaigns',
     code: 'FOLDER 01',
     name: 'Brand Campaigns',
-    tagline: 'Commercial Fashion, Beauty & F&B Campaigns',
-    description: 'High-conversion retail sale banners, cosmetic launches, and lookbook ads engineered for Lakmé, Fabindia, AJIO & Pizza Hut.',
+    tagline: 'Fashion, beauty and food brands',
+    description: 'Sale banners, product launches and ads for Lakmé, Fabindia, AJIO and Pizza Hut.',
     accent: 'from-cyan-400 to-blue-500',
     tools: ['Photoshop', 'Compositing', 'Retouching']
   },
@@ -46,8 +46,8 @@ const graphicFolders = [
     id: 'posters-flyers',
     code: 'FOLDER 02',
     name: 'Posters & Flyers',
-    tagline: 'Events, Nightlife, Fitness & Travel Print Collateral',
-    description: 'Print-ready A-series promotional posters and agency brochures combining custom lighting, layered typography, and thematic illustration.',
+    tagline: 'Events, nightlife, fitness and travel',
+    description: 'Posters and flyers ready for print, with custom lighting, layered type and illustration.',
     accent: 'from-blue-400 to-indigo-500',
     tools: ['Illustrator', 'Photoshop', 'Print CMYK']
   },
@@ -55,17 +55,17 @@ const graphicFolders = [
     id: 'social-creatives',
     code: 'FOLDER 03',
     name: 'Social Creatives',
-    tagline: 'Healthcare & Corporate Hiring Feed Ads',
-    description: 'Scroll-stopping 1:1 social media carousels and brand identity posts with mascot vectors, clean grid clarity, and strong CTAs.',
+    tagline: 'Healthcare and hiring posts',
+    description: 'Square social media posts with mascots, clean layouts and a clear call to action.',
     accent: 'from-emerald-400 to-cyan-500',
-    tools: ['Illustrator', 'Vector Mascot', 'Social UI']
+    tools: ['Illustrator', 'Mascots', 'Social Media']
   },
   {
     id: 'illustrations',
     code: 'FOLDER 04',
     name: 'Illustrations',
-    tagline: 'Custom Character Lineups & Editorial Environments',
-    description: 'Widescreen narrative scenes featuring stylized multi-character design, architectural interior details, and educational storytelling.',
+    tagline: 'Characters and scenes',
+    description: 'Wide illustrated scenes with several characters, detailed rooms and a small story in each.',
     accent: 'from-sky-400 to-indigo-400',
     tools: ['Illustrator', 'Character Art', 'Environment']
   }
@@ -84,7 +84,7 @@ const graphicWorks = [
     dimensions: '1024 × 1024 px',
     tools: ['Adobe Photoshop', 'Beauty Retouching', 'Typography'],
     palette: ['#FF9EBE', '#B31B34', '#161616', '#FFFFFF'],
-    description: 'High-impact beauty campaign square visual pairing editorial skin retouching, isolated lipstick product compositing, modern geometric wordmark, and a punchy 50% OFF promotional seal.',
+    description: 'Square sale ad for Lakmé. I retouched the model photo, placed the product on top and added a bold 50% OFF seal.',
     image: lakmeImg
   },
   {
@@ -98,7 +98,7 @@ const graphicWorks = [
     dimensions: '1024 × 723 px',
     tools: ['Adobe Photoshop', 'Fashion Campaign', 'Typography'],
     palette: ['#070707', '#F7C927', '#6E1D34', '#2C587C'],
-    description: 'Slanted split-screen fashion sale banner contrasting high-key apparel photography against pure black negative space, oversized translucent NOW LIVE typography, and stacked sale lockup.',
+    description: 'Sale banner for AJIO. The layout is split on a slant: bright fashion photos on one side, black space and a large NOW LIVE on the other.',
     image: ajioImg
   },
   {
@@ -112,7 +112,7 @@ const graphicWorks = [
     dimensions: '1024 × 379 px',
     tools: ['Adobe Photoshop', 'Food Compositing', 'Ad Banner'],
     palette: ['#E82315', '#141414', '#D9A76A', '#FFFFFF'],
-    description: 'Dark textured chalkboard promotional banner spotlighting a crisp wood-fired pizza product render, bold stacked display typography, hand-drawn delivery callout, and high-contrast 50% OFF speech badge.',
+    description: 'Pizza Hut deal banner on a dark chalkboard background, with the pizza up front, a big stacked headline, a hand-drawn delivery note and a 50% OFF badge.',
     image: pizzaHutImg
   },
   {
@@ -126,7 +126,7 @@ const graphicWorks = [
     dimensions: '791 × 1024 px',
     tools: ['Adobe Photoshop', 'Color Grading', 'Brand Layout'],
     palette: ['#5D161D', '#D98E73', '#F5EFE6', '#2B1517'],
-    description: 'Festive ethnic fashion print and social creative built around a royal maroon frame, warm jewelry tones, custom Rajwada calligraphic pairing, and clean retail footer hierarchy.',
+    description: 'Festive post and print ad for the Rajwada collection, with a royal maroon frame, warm jewellery colours and calligraphy-style lettering.',
     image: fabindiaImg
   },
 
@@ -142,7 +142,7 @@ const graphicWorks = [
     dimensions: '724 × 1024 px',
     tools: ['Adobe Illustrator', 'Vector Art', 'Display Type'],
     palette: ['#F9B233', '#0F1B24', '#D97706', '#FFF8E7'],
-    description: 'Thematic nightlife event flyer crafted with layered dark twilight hills, glowing amber full moon focal point, custom silhouettes (witch, bats, pumpkins), and structured drink specials typography.',
+    description: 'Halloween party flyer: dark hills, a glowing full moon, silhouettes of a witch, bats and pumpkins, and a clear list of drink offers.',
     image: hocusPocusImg
   },
   {
@@ -156,7 +156,7 @@ const graphicWorks = [
     dimensions: '724 × 1024 px',
     tools: ['Adobe Photoshop', 'Print Layout', 'Photo Manipulation'],
     palette: ['#2F3F38', '#449E48', '#F2B91E', '#FFFFFF'],
-    description: 'Energetic gym acquisition flyer utilizing angled diagonal color blocking, subtle background athlete double-exposure, clear checklist of training services, and a bold 20% OFF membership badge.',
+    description: 'Gym flyer with diagonal colour blocks, a faded athlete photo in the background, a checklist of services and a 20% OFF membership badge.',
     image: fitnessClubImg
   },
   {
@@ -170,7 +170,7 @@ const graphicWorks = [
     dimensions: '724 × 1024 px',
     tools: ['Adobe Photoshop', 'Clipping Masks', 'Print Design'],
     palette: ['#0E2447', '#FBBF24', '#06B6D4', '#FFFFFF'],
-    description: 'Multi-destination travel promotional flyer blending circular beach destination masks, dashed flight trajectory motif, 50% OFF seasonal pin, and three structured $999 tour pricing columns.',
+    description: 'Travel offer flyer with round photo frames for each beach, a dotted flight path, a 50% OFF pin and three tour price columns.',
     image: kiyaHolidaysImg
   },
   {
@@ -184,7 +184,7 @@ const graphicWorks = [
     dimensions: '724 × 1024 px',
     tools: ['Adobe Illustrator', 'Gradients', 'Event Branding'],
     palette: ['#F59E0B', '#EA580C', '#1D6B87', '#1C140D'],
-    description: 'Atmospheric club event poster built with a warm sunset sky gradient, sunburst rays, layered palm and bird silhouettes, oversized SUMMER typography, and clean DJ lineup hierarchy.',
+    description: 'Summer DJ night poster with a warm sunset sky, sun rays, palm and bird silhouettes, big SUMMER lettering and the DJ line-up.',
     image: tropicalSummerImg
   },
 
@@ -200,7 +200,7 @@ const graphicWorks = [
     dimensions: '1024 × 1024 px',
     tools: ['Adobe Illustrator', 'Vector Mascot', 'Social UI'],
     palette: ['#0B96C2', '#F7F1F0', '#FFFFFF', '#0D5E7A'],
-    description: 'Friendly clinic awareness creative featuring a custom cute tooth character mascot, organic asymmetric wave backdrop, flowing script-and-sans headline lockup, and clean appointment CTA.',
+    description: 'Friendly post for a dental clinic, with a cute tooth character I drew, soft wave shapes and a clear book-an-appointment button.',
     image: dentalCareImg
   },
   {
@@ -214,7 +214,7 @@ const graphicWorks = [
     dimensions: '1024 × 1024 px',
     tools: ['Adobe Photoshop', 'Adobe Illustrator', 'Corporate Ad'],
     palette: ['#3AE3DC', '#0F172A', '#FACC15', '#EA580C'],
-    description: 'High-visibility recruitment post on a bright aqua canvas combining a search-bar role callout, 3D finance and calculator vector composition, CV contact bar, and social brand icons.',
+    description: 'Hiring post for a Senior Accountant on a bright aqua background, with a search-bar style headline, finance icons and contact details.',
     image: uniqueWorldImg
   },
 
@@ -230,7 +230,7 @@ const graphicWorks = [
     dimensions: '1024 × 576 px',
     tools: ['Adobe Illustrator', 'Character Design', 'Environment Art'],
     palette: ['#214933', '#F3D9B1', '#E24A3F', '#2C5C9A'],
-    description: 'Custom-illustrated widescreen classroom scene featuring stylized student and mentor characters before a detailed chalkboard typography composition, framed motivational posters, and desk props.',
+    description: 'Illustrated classroom: a teacher and students in front of a chalkboard, with posters on the wall and props on the desks.',
     image: learnEnglishImg
   },
   {
@@ -244,7 +244,7 @@ const graphicWorks = [
     dimensions: '1024 × 682 px',
     tools: ['Adobe Illustrator', 'Scene Composition', 'Lighting'],
     palette: ['#20262E', '#F5B82E', '#3366A3', '#E8DAC6'],
-    description: 'Illustrated creative agency lineup set in a sunlit modern office with bold accent-wall motivational lettering, indoor greenery, framed wall art, and collaborative desk details.',
+    description: 'Illustration of a creative team in a sunny office, with motivational lettering on the wall, plants, framed art and shared desks.',
     image: teamworkImg
   }
 ];
@@ -377,13 +377,13 @@ const GraphicDesign = () => {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-950/40 backdrop-blur-md border border-cyan-400/40 text-xs font-mono uppercase tracking-widest text-cyan-300 shadow-[0_0_15px_rgba(0,240,255,0.2)]">
               <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#00F0FF] animate-pulse"></span>
-              <span>PROTOCOL 04 | GRAPHIC DESIGN</span>
+              <span>04 | GRAPHIC DESIGN</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight leading-tight">
               GRAPHIC DESIGN <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-blue-400 to-indigo-400 drop-shadow-[0_0_30px_rgba(0,240,255,0.45)]">
-                ORGANIZED FOLDERS.
+                POSTERS, ADS & MORE.
               </span>
             </h2>
           </div>
@@ -538,7 +538,7 @@ const GraphicDesign = () => {
                           ))}
                         </div>
                         <span className="text-[10px] font-mono text-white/40 uppercase tracking-wider">
-                          CLICK TO EXPLORE FOLDER
+                          CLICK TO OPEN
                         </span>
                       </div>
                     </div>
@@ -626,7 +626,7 @@ const GraphicDesign = () => {
                         <svg className="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
                         </svg>
-                        <span>INSPECT ARTWORK</span>
+                        <span>VIEW</span>
                       </div>
                     </div>
                   </div>
@@ -668,12 +668,12 @@ const GraphicDesign = () => {
 
         {/* Bottom Studio Note */}
         <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-white/40 uppercase tracking-widest">
-          <p>// DIRECTORY VAULT &bull; 4 FOLDERS &bull; 12 PRODUCTION GRAPHICS</p>
+          <p>// 4 FOLDERS &bull; 12 DESIGNS</p>
           <a
             href="#contact"
             className="text-cyan-400 hover:text-white transition-colors flex items-center gap-1.5"
           >
-            <span>COMMISSION BRAND CREATIVE</span>
+            <span>NEED A DESIGN?</span>
             <span>→</span>
           </a>
         </div>
@@ -696,7 +696,7 @@ const GraphicDesign = () => {
               <div className="flex items-center gap-2.5 min-w-0">
                 <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF] animate-pulse shrink-0"></span>
                 <span className="text-xs font-mono font-bold text-white/90 uppercase tracking-widest truncate">
-                  VISUAL INSPECTOR <span className="text-cyan-400">//</span> {selectedArt.title}
+                  DESIGN <span className="text-cyan-400">//</span> {selectedArt.title}
                 </span>
               </div>
 
@@ -763,13 +763,13 @@ const GraphicDesign = () => {
                       {selectedArt.title}
                     </h3>
                     <p className="text-xs font-mono text-cyan-400/80 uppercase tracking-wider">
-                      CLIENT / THEME: {selectedArt.brand}
+                      CLIENT: {selectedArt.brand}
                     </p>
                   </div>
 
                   <div className="space-y-2">
                     <div className="text-[11px] font-mono text-cyan-400 uppercase tracking-widest font-bold">
-                      // DESIGN DIRECTION
+                      // ABOUT THIS DESIGN
                     </div>
                     <p className="text-xs sm:text-sm text-white/75 font-light leading-relaxed">
                       {selectedArt.description}
@@ -831,7 +831,7 @@ const GraphicDesign = () => {
                     onClick={handleCloseLightbox}
                     className="text-cyan-400 hover:text-white font-bold transition-colors"
                   >
-                    HIRE FOR DESIGN ↗
+                    HIRE ME FOR DESIGN ↗
                   </a>
                 </div>
               </div>

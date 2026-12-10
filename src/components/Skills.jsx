@@ -7,38 +7,38 @@ gsap.registerPlugin(ScrollTrigger);
 const skillCategories = [
   { 
     title: '3D Animation & Rigging', 
-    desc: 'Modeling, rigging, keyframe animation, and asset optimization for films, games, and commercial projects.', 
-    tag: '3D ART & ANIMATION',
+    desc: 'Modelling, rigging and keyframe animation for films, games and ads.', 
+    tag: '3D',
     skills: ['Autodesk Maya', 'Blender', '3ds Max', 'Cinema 4D', 'Rigging'] 
   },
   { 
     title: 'Web Design & Coding', 
-    desc: 'Designing and building responsive, high-performance web applications with modern frontend frameworks.', 
-    tag: 'FULL-STACK WEB',
+    desc: 'Designing and building fast, mobile-friendly websites with React and JavaScript.', 
+    tag: 'WEB',
     skills: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Angular'] 
   },
   { 
     title: 'Game Development', 
-    desc: 'Integrating 3D assets, environment design, and interactive gameplay mechanics into real-time game engines.', 
-    tag: 'INTERACTIVE ENGINES',
+    desc: 'Bringing 3D assets into Unity and Unreal, and building levels and gameplay.', 
+    tag: 'GAMES',
     skills: ['Unity', 'Unreal Engine', 'Asset Optimization', 'Interactive 3D'] 
   },
   { 
     title: 'Graphic Design', 
-    desc: 'Creating visual identity, social media graphics, promotional banners, and marketing brochures.', 
-    tag: 'BRAND & VISUALS',
+    desc: 'Logos, social media posts, banners and brochures.', 
+    tag: 'DESIGN',
     skills: ['Photoshop', 'Illustrator', 'Design Thinking', 'Brand Assets'] 
   },
   { 
     title: 'Video Editing & Motion', 
-    desc: 'Editing cinematic video commercials, motion graphics, promo reels, and visual effects.', 
-    tag: 'POST-PRODUCTION',
+    desc: 'Editing video ads and promo reels, with motion graphics and effects.', 
+    tag: 'VIDEO',
     skills: ['Premiere Pro', 'After Effects', 'Video Editing', 'Motion Graphics'] 
   },
   { 
     title: 'Design Thinking & Wireframing', 
-    desc: 'Conceptualizing user experiences, wireframing interfaces, and translating ideas into visual products.', 
-    tag: 'UX & WIREFRAMES',
+    desc: 'Planning how a site or app should work, and sketching wireframes before the design starts.', 
+    tag: 'UX',
     skills: ['Wireframing', 'Design Systems', 'UI Layouts', 'Prototyping'] 
   },
 ];
@@ -150,13 +150,13 @@ const Skills = () => {
       {/* Section Header Badge */}
       <div className="absolute top-8 inset-x-0 z-20 max-w-7xl mx-auto px-6 md:px-12 pointer-events-none flex items-center justify-between">
         <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-black/80 backdrop-blur-2xl border border-blue-500/40 text-xs font-mono uppercase tracking-widest text-white shadow-[0_0_20px_rgba(59,130,246,0.2)]">
-          <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping shadow-[0_0_10px_#00F0FF]"></span>
-          <span className="text-cyan-400 font-bold">PROTOCOL 03</span>
+          <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF]"></span>
+          <span className="text-cyan-400 font-bold">03</span>
           <span className="text-white/40">|</span>
-          <span className="text-blue-400 font-semibold">TECH MATRIX & SCHEMATICS</span>
+          <span className="text-blue-400 font-semibold">SKILLS</span>
         </div>
         <div className="hidden sm:flex items-center gap-2 text-xs font-mono text-cyan-300 font-bold tracking-wider">
-          <span>TECHNICAL SKILLSETS & FRAMEWORKS</span>
+          <span>TOOLS I WORK WITH</span>
         </div>
       </div>
 
