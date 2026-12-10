@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { playClickSFX, playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
-import fetcImg from '../assets/projects/fetc-presentation.png';
-import auraVoyageImg from '../assets/projects/auravoyage-presentation.png';
-import verdoraImg from '../assets/projects/verdora-presentation.png';
-import aetherImg from '../assets/projects/aether-presentation.png';
-import havenixImg from '../assets/projects/havenix-presentation.png';
-import atelierVesperImg from '../assets/projects/atelier-vesper-presentation.png';
+import fetcImg from '../assets/projects/fetc-presentation.webp';
+import auraVoyageImg from '../assets/projects/auravoyage-presentation.webp';
+import verdoraImg from '../assets/projects/verdora-presentation.webp';
+import aetherImg from '../assets/projects/aether-presentation.webp';
+import havenixImg from '../assets/projects/havenix-presentation.webp';
+import atelierVesperImg from '../assets/projects/atelier-vesper-presentation.webp';
 
 /**
  * =======================================================================

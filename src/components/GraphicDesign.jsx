@@ -3,24 +3,24 @@ import { motion } from 'framer-motion';
 import { playClickSFX, playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
 
 // Organized folder imports: brand-campaigns/
-import lakmeImg from '../assets/graphics/brand-campaigns/lakme-party-campaign.jpg';
-import pizzaHutImg from '../assets/graphics/brand-campaigns/pizza-hut-banner.jpg';
-import fabindiaImg from '../assets/graphics/brand-campaigns/fabindia-rajwada-campaign.jpg';
-import ajioImg from '../assets/graphics/brand-campaigns/ajio-big-bold-sale.jpg';
+import lakmeImg from '../assets/graphics/brand-campaigns/lakme-party-campaign.webp';
+import pizzaHutImg from '../assets/graphics/brand-campaigns/pizza-hut-banner.webp';
+import fabindiaImg from '../assets/graphics/brand-campaigns/fabindia-rajwada-campaign.webp';
+import ajioImg from '../assets/graphics/brand-campaigns/ajio-big-bold-sale.webp';
 
 // Organized folder imports: posters-flyers/
-import hocusPocusImg from '../assets/graphics/posters-flyers/hocus-pocus-halloween.jpg';
-import fitnessClubImg from '../assets/graphics/posters-flyers/fitness-club-flyer.jpg';
-import kiyaHolidaysImg from '../assets/graphics/posters-flyers/kiya-holidays-travel.jpg';
-import tropicalSummerImg from '../assets/graphics/posters-flyers/tropical-summer-poster.jpg';
+import hocusPocusImg from '../assets/graphics/posters-flyers/hocus-pocus-halloween.webp';
+import fitnessClubImg from '../assets/graphics/posters-flyers/fitness-club-flyer.webp';
+import kiyaHolidaysImg from '../assets/graphics/posters-flyers/kiya-holidays-travel.webp';
+import tropicalSummerImg from '../assets/graphics/posters-flyers/tropical-summer-poster.webp';
 
 // Organized folder imports: social-creatives/
-import dentalCareImg from '../assets/graphics/social-creatives/dental-care-social.jpg';
-import uniqueWorldImg from '../assets/graphics/social-creatives/uniqueworld-hiring-post.jpg';
+import dentalCareImg from '../assets/graphics/social-creatives/dental-care-social.webp';
+import uniqueWorldImg from '../assets/graphics/social-creatives/uniqueworld-hiring-post.webp';
 
 // Organized folder imports: illustrations/
-import learnEnglishImg from '../assets/graphics/illustrations/learn-english-illustration.jpg';
-import teamworkImg from '../assets/graphics/illustrations/teamwork-studio-illustration.jpg';
+import learnEnglishImg from '../assets/graphics/illustrations/learn-english-illustration.webp';
+import teamworkImg from '../assets/graphics/illustrations/teamwork-studio-illustration.webp';
 
 /**
  * =======================================================================

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
-import pictureImg from '../assets/Portfolio/picture.png';
+import pictureImg from '../assets/Portfolio/picture.webp';
 import { playHoverSFX, playClickSFX } from '../utils/sfx';
 
 const Hero = () => {
