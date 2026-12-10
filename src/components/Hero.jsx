@@ -156,10 +156,10 @@ const Hero = () => {
         </div>
 
         {/* Main Center Cinematic Stage Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8 my-auto py-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-12 items-center gap-8 my-auto py-6">
 
           {/* Left Side: Developer Story & Description */}
-          <div className="lg:col-span-5 flex flex-col items-start space-y-4 sm:space-y-5 text-left">
+          <div className="xl:col-span-5 flex flex-col items-start space-y-4 sm:space-y-5 text-left">
 
             <div className="hero-anim-item flex flex-wrap items-center gap-2.5">
               <span className="px-2.5 py-0.5 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-black text-[10px] sm:text-xs rounded tracking-widest shadow-[0_0_20px_rgba(59,130,246,0.6)] animate-pulse">STARK PROTOCOL</span>
@@ -256,7 +256,7 @@ const Hero = () => {
           </div>
 
           {/* Center Stage: Floating Holographic Developer Card */}
-          <div className="lg:col-span-4 flex justify-center perspective-[1400px] relative my-6 lg:my-0">
+          <div className="xl:col-span-4 flex justify-center perspective-[1400px] relative my-6 lg:my-0">
 
             {/* Top Laser Guideline */}
             <div className="absolute -top-10 left-1/2 -translate-x-1/2 flex flex-col items-center pointer-events-none z-20">
@@ -276,8 +276,8 @@ const Hero = () => {
               <div className="absolute -top-3 left-0 sm:-left-6 md:-left-10 z-40 px-3 py-1.5 sm:px-3.5 sm:py-2 bg-[#091122]/95 backdrop-blur-2xl border border-cyan-400/60 rounded-2xl shadow-[0_10px_30px_rgba(0,240,255,0.25)] flex items-center gap-2 animate-bounce" style={{ animationDuration: '4s' }}>
                 <span className="text-cyan-400 font-mono font-black text-xs sm:text-sm">98%</span>
                 <div className="text-left">
-                  <div className="text-[8px] sm:text-[9px] font-mono text-cyan-300 font-bold uppercase tracking-wider">3D ANIMATION</div>
-                  <div className="text-[7px] sm:text-[8px] font-mono text-white/60 font-bold">SKILL LEVEL</div>
+                  <div className="text-[9px] sm:text-[10px] font-mono text-cyan-300 font-bold uppercase tracking-wider">3D ANIMATION</div>
+                  <div className="text-[9px] font-mono text-white/60 font-bold">SKILL LEVEL</div>
                 </div>
               </div>
 
@@ -311,7 +311,7 @@ const Hero = () => {
                   alt="Meet Pavagadhi - Developer Portrait"
                   loading="eager"
                   decoding="async"
-                  fetchpriority="high"
+                  fetchPriority="high"
                   className="w-full h-[320px] sm:h-[370px] md:h-[410px] object-cover object-top rounded-[1.8rem] group-hover:scale-[1.02] transition-transform duration-500 relative z-10 filter contrast-105"
                 />
 
@@ -329,7 +329,7 @@ const Hero = () => {
           </div>
 
           {/* Right Side: Interactive Stark Diagnostic Terminal & Skill Matrix */}
-          <div className="hero-anim-item lg:col-span-3 flex flex-col items-start space-y-4 text-left w-full">
+          <div className="hero-anim-item lg:col-span-2 lg:max-w-2xl lg:justify-self-center xl:col-span-3 xl:max-w-none flex flex-col items-start space-y-4 text-left w-full">
             <div
               ref={schematicsRef}
               className="relative group w-full transition-all duration-500 hover:scale-[1.02]"
@@ -427,7 +427,7 @@ const Hero = () => {
         </div>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-6 lg:gap-8 text-xs font-mono uppercase tracking-widest text-white/80">
+        <nav className="hidden xl:flex items-center gap-8 text-xs font-mono uppercase tracking-widest text-white/80">
           <a href="#home" className="hover:text-cyan-400 transition-colors">Home</a>
           <a href="#about" className="hover:text-cyan-400 transition-colors">About</a>
           <a href="#expertise" className="hover:text-cyan-400 transition-colors">Expertise</a>
@@ -438,7 +438,7 @@ const Hero = () => {
         </nav>
 
         {/* Desktop CTA Button & Socials */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-3">
           <a
             href="https://github.com/MrStark0257"
             target="_blank"
@@ -489,7 +489,7 @@ const Hero = () => {
         {/* Mobile Hamburger Menu Toggle Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden p-2 rounded-xl bg-blue-500/10 border border-blue-500/30 text-cyan-400 focus:outline-none"
+          className="xl:hidden p-2 rounded-xl bg-blue-500/10 border border-blue-500/30 text-cyan-400 focus:outline-none"
           aria-label="Toggle Mobile Menu"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -503,7 +503,7 @@ const Hero = () => {
 
         {/* Mobile Slide-down Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="absolute top-full left-0 w-full bg-[#050b17]/95 backdrop-blur-2xl border-b border-blue-500/30 p-6 flex flex-col space-y-4 md:hidden z-50 shadow-2xl animate-fadeIn">
+          <div className="absolute top-full left-0 w-full bg-[#050b17]/95 backdrop-blur-2xl border-b border-blue-500/30 p-6 flex flex-col space-y-4 xl:hidden z-50 shadow-2xl animate-fadeIn">
             {['home', 'about', 'expertise', 'skills', 'projects', 'graphics', 'contact'].map((link) => (
               <a
                 key={link}

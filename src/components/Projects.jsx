@@ -342,12 +342,12 @@ const Projects = () => {
 
                     {/* Optional Demo Credentials Badge */}
                     {project.demoCredentials && (
-                      <div className="px-3 py-2 rounded-xl bg-amber-500/10 border border-amber-400/30 flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-amber-300">
+                      <div className="px-3 py-2 rounded-xl bg-amber-500/10 border border-amber-400/30 flex flex-wrap items-center justify-between gap-1 text-[10px] sm:text-[11px] font-mono text-amber-300">
                         <span className="flex items-center gap-1.5 font-bold shrink-0">
                           <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
                           DEMO LOGIN:
                         </span>
-                        <span className="text-white/90 truncate ml-2">
+                        <span className="text-white/90">
                           ID: <strong className="text-amber-200 font-bold">{project.demoCredentials.username}</strong> &bull; PASS: <strong className="text-amber-200 font-bold">{project.demoCredentials.password}</strong>
                         </span>
                       </div>

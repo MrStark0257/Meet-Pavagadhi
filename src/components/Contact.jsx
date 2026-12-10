@@ -135,7 +135,7 @@ const Contact = () => {
           <div className="absolute bottom-4 right-4 w-6 h-6 border-b-2 border-r-2 border-cyan-400 pointer-events-none" />
 
           {/* Top Hologram Header */}
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 border-b border-white/10">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-white/10">
             <div className="space-y-2">
               <span className="text-[10px] font-mono font-bold text-cyan-400 bg-blue-500/10 px-3 py-1 rounded border border-blue-500/30 uppercase tracking-widest">
                 TRANSMISSION TERMINAL
@@ -147,7 +147,7 @@ const Contact = () => {
                 </span>
               </h2>
             </div>
-            <p className="text-white/60 text-xs sm:text-sm font-light max-w-xs leading-relaxed border-l-2 border-cyan-400/50 pl-4">
+            <p className="text-white/60 text-xs sm:text-sm font-light max-w-md lg:max-w-xs leading-relaxed border-l-2 border-cyan-400/50 pl-4">
               Direct connection for 3D animation, game engine projects, web architecture, and video post-production.
             </p>
           </div>
@@ -181,7 +181,7 @@ const Contact = () => {
                       <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
                       NODE F // CALENDLY 1-ON-1
                     </span>
-                    <span className="text-sm font-black text-white group-hover:text-cyan-300 transition-colors block truncate">
+                    <span className="text-sm font-black text-white group-hover:text-cyan-300 transition-colors block leading-tight">
                       Schedule 30-Min Call
                     </span>
                   </div>
@@ -227,7 +227,7 @@ const Contact = () => {
                 </div>
                 <div className="overflow-hidden">
                   <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE B // ENCRYPTED MAIL</span>
-                  <a href="mailto:haneypavagadhi1234@gmail.com" className="text-xs sm:text-sm font-bold text-white hover:text-cyan-300 transition-colors truncate block">
+                  <a href="mailto:haneypavagadhi1234@gmail.com" className="text-xs sm:text-sm font-bold text-white hover:text-cyan-300 transition-colors break-all block">
                     haneypavagadhi1234@gmail.com
                   </a>
                 </div>
@@ -288,7 +288,7 @@ const Contact = () => {
                 </div>
                 <div className="overflow-hidden">
                   <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE E // LINKEDIN TRANSMISSION</span>
-                  <span className="text-xs sm:text-sm font-bold text-white group-hover:text-cyan-300 transition-colors truncate block">
+                  <span className="text-xs sm:text-sm font-bold text-white group-hover:text-cyan-300 transition-colors break-all block">
                     linkedin.com/in/meet-pavagadhi-66087a205
                   </span>
                 </div>

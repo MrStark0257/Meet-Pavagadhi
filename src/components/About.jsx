@@ -288,7 +288,7 @@ const About = () => {
                   <span className="text-[10px] text-white/40">8 TOOLS</span>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2.5">
+                <div className="grid grid-cols-1 min-[400px]:grid-cols-2 gap-2.5">
                   {[
                     { name: 'Autodesk Maya', cat: '3D Modeling & Rig' },
                     { name: 'Blender', cat: 'Render & Cycles' },

@@ -160,7 +160,7 @@ const Expertise = () => {
             <span className="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-cyan-400 animate-ping shadow-[0_0_10px_#00F0FF]"></span>
             <span className="text-cyan-400 font-bold">PROTOCOL 02</span>
             <span className="text-white/40">|</span>
-            <span className="text-blue-400 font-semibold truncate max-w-[190px] sm:max-w-none">SPECIALIZATIONS & SERVICES</span>
+            <span className="text-blue-400 font-semibold">SPECIALIZATIONS & SERVICES</span>
           </div>
           <h2 className="text-2xl sm:text-3xl md:text-5xl font-black text-white tracking-tight leading-tight">
             DOMAINS OF EXPERTISE <br />
