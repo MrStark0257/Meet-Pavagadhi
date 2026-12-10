@@ -29,7 +29,6 @@
 - [VERDORA](https://sanchitsharma217-arch.github.io/verdora/): online plant shop (React 19, Tailwind CSS, Framer Motion, Supabase)
 - [AETHER](https://sanchitsharma217-arch.github.io/aether/): minimal tech store with no ads (Next.js 16, React 19, Tailwind CSS v4)
 - [Havenix](https://sanchitsharma217-arch.github.io/Havenix/): architecture and interior design studio website with an interactive 3D scene (Next.js 16, Three.js, React Three Fiber, GSAP)
-- Atelier Vesper: custom WordPress theme for interior design studios, built without a page builder (PHP, GSAP, Lenis)
 - Graphic design for brands including Lakmé, Fabindia, AJIO and Pizza Hut
 
 ## Profiles

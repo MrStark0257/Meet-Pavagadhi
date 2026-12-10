@@ -7,7 +7,7 @@ Personal portfolio of **Meet Pavagadhi**, founder of [Nexveda Technology](https:
 ## What's inside
 
 - **Hero, About, Expertise, Skills**: profile, experience timeline, software toolset and service areas
-- **Projects**: live client work (FETC, AuraVoyage, Verdora, Aether, Havenix, Atelier Vesper) with presentation mockups
+- **Projects**: live client work (FETC, AuraVoyage, Verdora, Aether, Havenix) with presentation mockups
 - **Graphic Design**: folder-style gallery of brand campaigns, posters, social creatives and illustrations with a lightbox
 - **Contact**: contact form that sends email through a serverless function, plus Calendly booking
 

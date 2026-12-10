@@ -5,7 +5,6 @@ import auraVoyageImg from '../assets/projects/auravoyage-presentation.webp';
 import verdoraImg from '../assets/projects/verdora-presentation.webp';
 import aetherImg from '../assets/projects/aether-presentation.webp';
 import havenixImg from '../assets/projects/havenix-presentation.webp';
-import atelierVesperImg from '../assets/projects/atelier-vesper-presentation.webp';
 
 /**
  * =======================================================================
@@ -113,30 +112,6 @@ const projectsData = [
       'Project pages with large, full-width photos'
     ],
     liveUrl: 'https://sanchitsharma217-arch.github.io/Havenix/',
-    year: '2026'
-  },
-  {
-    id: 'atelier-vesper',
-    title: 'Atelier Vesper',
-    category: 'WordPress & CMS',
-    subtitle: 'WordPress theme for interior design studios',
-    badge: 'LIVE THEME',
-    clientTag: '2026 • WORDPRESS',
-    description: 'A custom WordPress theme for interior design and architecture studios. No page builder: it is hand-written PHP, CSS and JavaScript, with a custom post type for projects and smooth scroll animations.',
-    fullDescription: 'Atelier Vesper is a WordPress theme I wrote from scratch, without Elementor or any other page builder, so it stays fast and easy to manage. Studios add each project as its own post with location, area and materials. It has warm colours, magazine-style typography, smooth scrolling (Lenis) and parallax effects (GSAP ScrollTrigger). The enquiry form works without any plugin.',
-    image: atelierVesperImg,
-    tags: ['WordPress 6.0+', 'PHP 8.2', 'GSAP ScrollTrigger', 'Lenis Smooth Scroll', 'theme.json', 'CSS3 & Vanilla JS'],
-    highlights: [
-      'Warm, magazine-style design with page-reveal animations',
-      'Custom Projects post type with location, area and materials fields',
-      'Smooth scrolling (Lenis) and parallax (GSAP ScrollTrigger)',
-      'Built-in enquiry form with spam protection (nonce check and honeypot)'
-    ],
-    liveUrl: 'https://past-table.localsite.io',
-    demoCredentials: {
-      username: 'friction',
-      password: 'gifted'
-    },
     year: '2026'
   }
 ];
