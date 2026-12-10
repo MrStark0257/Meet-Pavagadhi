@@ -29,3 +29,8 @@ img {
 .offscreen-paused * {
   animation-play-state: paused !important;
 }
+
+/* Intro animation is shown once per tab session (see index.html and App.jsx) */
+.intro-seen [data-preloader] {
+  display: none !important;
+}

@@ -1,4 +1,4 @@
-import { useState, lazy, Suspense } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import Preloader from './components/Preloader';
@@ -16,6 +16,16 @@ const Footer = lazy(() => import('./components/Footer'));
 
 function App() {
   const [loading, setLoading] = useState(true);
+
+  // Remember that the intro was shown; later visits in this tab session skip it
+  // (index.html adds .intro-seen and the Preloader then finishes at once).
+  useEffect(() => {
+    try {
+      sessionStorage.setItem('mp-intro-seen', '1');
+    } catch {
+      // storage unavailable (private mode): the intro simply plays again
+    }
+  }, []);
 
   return (
     <main className="bg-[#050505] min-h-screen text-white relative selection:bg-blue-600 selection:text-white">

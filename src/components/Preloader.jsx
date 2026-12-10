@@ -7,6 +7,12 @@ const Preloader = ({ onComplete }) => {
   const reactorRef = useRef(null);
 
   useEffect(() => {
+    // Already seen in this tab session (see index.html): hidden by CSS, finish at once
+    if (document.documentElement.classList.contains('intro-seen')) {
+      if (onComplete) onComplete();
+      return;
+    }
+
     const tl = gsap.timeline({
       onComplete: () => {
         if (onComplete) onComplete();
@@ -50,6 +56,7 @@ const Preloader = ({ onComplete }) => {
   return (
     <div
       ref={preloaderRef}
+      data-preloader
       aria-hidden="true"
       className="fixed inset-0 z-[9999] bg-[#030712] flex items-center justify-center select-none overflow-hidden"
     >

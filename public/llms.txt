@@ -24,11 +24,11 @@
 
 ## Projects
 
-- [FETC Official Portal](https://fetc.in/): website for an English test coaching and study abroad centre in Surat (React, Tailwind CSS), 2024
-- [AuraVoyage Tours & Travel](https://mrstark0257.github.io/AuraVoyage-Tours-And-Travel/): travel website with 38 tours, 72 places to stay and a build-your-own package tool (React 19, TypeScript, Tailwind CSS v4)
-- [VERDORA](https://sanchitsharma217-arch.github.io/verdora/): online plant shop (React 19, Tailwind CSS, Framer Motion, Supabase)
-- [AETHER](https://sanchitsharma217-arch.github.io/aether/): minimal tech store with no ads (Next.js 16, React 19, Tailwind CSS v4)
-- [Havenix](https://sanchitsharma217-arch.github.io/Havenix/): architecture and interior design studio website with an interactive 3D scene (Next.js 16, Three.js, React Three Fiber, GSAP)
+- [FETC Official Portal](https://meet-pavagadhi.vercel.app/projects/fetc) (live: https://fetc.in/): website for an English test coaching and study abroad centre in Surat (React, Tailwind CSS), 2024
+- [AuraVoyage Tours & Travel](https://meet-pavagadhi.vercel.app/projects/auravoyage) (live: https://mrstark0257.github.io/AuraVoyage-Tours-And-Travel/): travel website with 38 tours, 72 places to stay and a build-your-own package tool (React 19, TypeScript, Tailwind CSS v4)
+- [VERDORA](https://meet-pavagadhi.vercel.app/projects/verdora) (live: https://sanchitsharma217-arch.github.io/verdora/): online plant shop (React 19, Tailwind CSS, Framer Motion, Supabase)
+- [AETHER](https://meet-pavagadhi.vercel.app/projects/aether) (live: https://sanchitsharma217-arch.github.io/aether/): minimal tech store with no ads (Next.js 16, React 19, Tailwind CSS v4)
+- [Havenix](https://meet-pavagadhi.vercel.app/projects/havenix) (live: https://sanchitsharma217-arch.github.io/Havenix/): architecture and interior design studio website with an interactive 3D scene (Next.js 16, Three.js, React Three Fiber, GSAP)
 - Graphic design for brands including Lakmé, Fabindia, AJIO and Pizza Hut
 
 ## Profiles

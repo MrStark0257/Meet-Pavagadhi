@@ -3,6 +3,8 @@
 
 <head>
   <meta charset="UTF-8" />
+  <!-- Skip the intro animation after the first visit in this tab session -->
+  <script>try{if(sessionStorage.getItem('mp-intro-seen'))document.documentElement.classList.add('intro-seen')}catch(e){}</script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=10" />
   <link rel="shortcut icon" type="image/svg+xml" href="/favicon.svg?v=10" />
   <link rel="apple-touch-icon" href="/favicon.svg?v=10" />
