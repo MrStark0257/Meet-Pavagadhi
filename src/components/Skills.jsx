@@ -166,7 +166,7 @@ const Skills = () => {
           <div 
             key={i}
             ref={el => cardsRef.current[i] = el}
-            className="absolute shrink-0 w-[84vw] sm:w-[340px] md:w-[380px] h-[440px] md:h-[480px] rounded-[2.5rem] p-7 md:p-9 bg-[#090d16]/95 backdrop-blur-3xl border border-blue-500/30 flex flex-col justify-between overflow-hidden group shadow-[0_30px_70px_rgba(0,0,0,0.9)] hover:border-cyan-400/80 transition-colors duration-300 will-change-transform"
+            className="absolute shrink-0 w-[84vw] sm:w-[340px] md:w-[380px] h-[440px] md:h-[480px] rounded-[2.5rem] p-7 md:p-9 bg-[#090d16]/95 will-change-transform border border-blue-500/30 flex flex-col justify-between overflow-hidden group shadow-[0_30px_70px_rgba(0,0,0,0.9)] hover:border-cyan-400/80 transition-colors duration-300 will-change-transform"
             style={{
               backfaceVisibility: 'hidden',
               WebkitBackfaceVisibility: 'hidden'

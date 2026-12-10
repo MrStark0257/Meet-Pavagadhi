@@ -3,8 +3,10 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import { initPauseOffscreen } from './utils/pauseOffscreen.js'
+import { initSmoothScroll } from './utils/smoothScroll.js'
 
 initPauseOffscreen()
+initSmoothScroll()
 
 const container = document.getElementById('root')
 const app = (

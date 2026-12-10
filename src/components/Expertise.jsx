@@ -180,7 +180,7 @@ const Expertise = () => {
           <div
             key={index}
             ref={el => cardsRef.current[index] = el}
-            className="absolute inset-x-0 mx-auto w-full p-5 sm:p-7 md:p-11 rounded-2xl sm:rounded-3xl md:rounded-[2.5rem] bg-[#090e1c]/95 backdrop-blur-3xl border border-blue-500/40 shadow-[0_20px_50px_rgba(0,0,0,0.9)] md:shadow-[0_30px_80px_rgba(0,0,0,0.95)] flex flex-col justify-between h-[340px] sm:h-[380px] md:h-[440px] overflow-hidden group hover:border-cyan-400 hover:shadow-[0_30px_90px_rgba(0,240,255,0.3)] transition-colors duration-300 will-change-transform"
+            className="absolute inset-x-0 mx-auto w-full p-5 sm:p-7 md:p-11 rounded-2xl sm:rounded-3xl md:rounded-[2.5rem] bg-[#090e1c]/95 will-change-transform border border-blue-500/40 shadow-[0_20px_50px_rgba(0,0,0,0.9)] md:shadow-[0_30px_80px_rgba(0,0,0,0.95)] flex flex-col justify-between h-[340px] sm:h-[380px] md:h-[440px] overflow-hidden group hover:border-cyan-400 hover:shadow-[0_30px_90px_rgba(0,240,255,0.3)] transition-colors duration-300 will-change-transform"
             style={{
               backfaceVisibility: 'hidden',
               WebkitBackfaceVisibility: 'hidden'
