@@ -18,7 +18,7 @@ function App() {
   const [loading, setLoading] = useState(true);
 
   return (
-    <main className="bg-[#050505] min-h-screen text-white relative md:cursor-none selection:bg-blue-600 selection:text-white">
+    <main className="bg-[#050505] min-h-screen text-white relative selection:bg-blue-600 selection:text-white">
       {/* Cinematic Preloader */}
       {loading && <Preloader onComplete={() => setLoading(false)} />}
 

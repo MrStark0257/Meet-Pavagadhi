@@ -5,7 +5,6 @@ import pictureImg from '../assets/Portfolio/picture.webp';
 const Hero = () => {
   const sectionRef = useRef(null);
   const cardRef = useRef(null);
-  const spotlightRef = useRef(null);
   const contentRef = useRef(null);
   const schematicsRef = useRef(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -47,34 +46,6 @@ const Hero = () => {
         ease: "sine.inOut"
       });
     }
-
-    const handleMouseMove = (e) => {
-      const rect = section.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-
-      if (spotlightRef.current) {
-        spotlightRef.current.style.transform = `translate3d(${x - 300}px, ${y - 300}px, 0)`;
-      }
-    };
-
-    const handleMouseEnter = () => {
-      if (spotlightRef.current) gsap.to(spotlightRef.current, { opacity: 1, duration: 0.3 });
-    };
-
-    const handleMouseLeave = () => {
-      if (spotlightRef.current) gsap.to(spotlightRef.current, { opacity: 0, duration: 0.3 });
-    };
-
-    section.addEventListener("mousemove", handleMouseMove);
-    section.addEventListener("mouseenter", handleMouseEnter);
-    section.addEventListener("mouseleave", handleMouseLeave);
-
-    return () => {
-      section.removeEventListener("mousemove", handleMouseMove);
-      section.removeEventListener("mouseenter", handleMouseEnter);
-      section.removeEventListener("mouseleave", handleMouseLeave);
-    };
   }, []);
 
   return (
@@ -128,15 +99,6 @@ const Hero = () => {
           </div>
         </div>
       </div>
-
-      {/* 2. Direct Mouse Tracking Spotlight Beam */}
-      <div
-        ref={spotlightRef}
-        className="hidden md:block absolute top-0 left-0 w-[600px] h-[600px] rounded-full pointer-events-none z-10 opacity-0 blur-[90px] transition-opacity duration-300"
-        style={{
-          background: 'radial-gradient(circle, rgba(59,130,246,0.35) 0%, rgba(6,182,212,0.1) 40%, transparent 70%)'
-        }}
-      ></div>
 
       {/* 3. Main Content Layer */}
       <div ref={contentRef} className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 min-h-screen flex flex-col justify-between pt-24 sm:pt-28 pb-10">
@@ -272,12 +234,12 @@ const Hero = () => {
               ref={cardRef}
               className="relative group transform-gpu transition-all duration-500 z-10"
             >
-              {/* Floating Widget 1: Top-Left Accuracy Badge */}
+              {/* Floating Widget 1: Top-Left Experience Badge */}
               <div className="absolute -top-3 left-0 sm:-left-6 md:-left-10 z-40 px-3 py-1.5 sm:px-3.5 sm:py-2 bg-[#091122]/95 backdrop-blur-2xl border border-cyan-400/60 rounded-2xl shadow-[0_10px_30px_rgba(0,240,255,0.25)] flex items-center gap-2 animate-bounce" style={{ animationDuration: '4s' }}>
-                <span className="text-cyan-400 font-mono font-black text-xs sm:text-sm">98%</span>
+                <span className="text-cyan-400 font-mono font-black text-xs sm:text-sm">5+ YRS</span>
                 <div className="text-left">
                   <div className="text-[9px] sm:text-[10px] font-mono text-cyan-300 font-bold uppercase tracking-wider">3D ANIMATION</div>
-                  <div className="text-[9px] font-mono text-white/60 font-bold">SKILL LEVEL</div>
+                  <div className="text-[9px] font-mono text-white/60 font-bold">EXPERIENCE</div>
                 </div>
               </div>
 
@@ -346,25 +308,23 @@ const Hero = () => {
                 <div className="flex items-center justify-between pb-3 border-b border-white/10">
                   <div>
                     <div className="text-[9px] sm:text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-widest">// SKILLS OVERVIEW</div>
-                    <div className="text-sm sm:text-base font-black text-white tracking-tight">ENGINEERING SKILL MATRIX</div>
+                    <div className="text-sm sm:text-base font-black text-white tracking-tight">WHAT I DO</div>
                   </div>
                   <span className="text-[9px] sm:text-[10px] font-mono text-cyan-300 bg-cyan-500/10 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border border-cyan-400/40 font-bold shadow-[0_0_12px_rgba(0,240,255,0.3)]">
                     ONLINE
                   </span>
                 </div>
 
-                {/* Skill Matrix Progress Indicators */}
+                {/* Skill Areas */}
                 <div className="space-y-3 font-mono text-xs">
                   <div>
                     <div className="flex justify-between items-center text-white/90 font-bold mb-1.5 text-[11px] sm:text-xs">
                       <span className="flex items-center gap-1.5 truncate">
                         <span className="text-cyan-400">❖</span> 3D ANIMATION & RIGGING
                       </span>
-                      <span className="text-cyan-400 font-bold ml-2">98%</span>
+                      <span className="text-cyan-400 font-bold ml-2 shrink-0">SINCE 2021</span>
                     </div>
-                    <div className="w-full h-2 bg-black/80 rounded-full overflow-hidden border border-blue-500/30 p-0.5">
-                      <div className="h-full bg-gradient-to-r from-blue-500 via-cyan-400 to-indigo-400 rounded-full w-[98%] shadow-[0_0_12px_#00F0FF]"></div>
-                    </div>
+                    <div className="text-[10px] sm:text-[11px] text-white/50 pl-5">Blender · Maya · Rigging · Rendering</div>
                   </div>
 
                   <div>
@@ -372,11 +332,9 @@ const Hero = () => {
                       <span className="flex items-center gap-1.5 truncate">
                         <span className="text-blue-400">⚡</span> FULL-STACK WEB DEV
                       </span>
-                      <span className="text-blue-400 font-bold ml-2">95%</span>
+                      <span className="text-blue-400 font-bold ml-2 shrink-0">SINCE 2022</span>
                     </div>
-                    <div className="w-full h-2 bg-black/80 rounded-full overflow-hidden border border-blue-500/30 p-0.5">
-                      <div className="h-full bg-gradient-to-r from-blue-600 to-blue-400 rounded-full w-[95%]"></div>
-                    </div>
+                    <div className="text-[10px] sm:text-[11px] text-white/50 pl-5">React · Next.js · Tailwind · Node</div>
                   </div>
 
                   <div>
@@ -384,11 +342,9 @@ const Hero = () => {
                       <span className="flex items-center gap-1.5 truncate">
                         <span className="text-cyan-300">🎮</span> GAME DEV & VFX
                       </span>
-                      <span className="text-cyan-300 font-bold ml-2">92%</span>
+                      <span className="text-cyan-300 font-bold ml-2 shrink-0">SINCE 2020</span>
                     </div>
-                    <div className="w-full h-2 bg-black/80 rounded-full overflow-hidden border border-blue-500/30 p-0.5">
-                      <div className="h-full bg-gradient-to-r from-indigo-500 to-cyan-400 rounded-full w-[92%]"></div>
-                    </div>
+                    <div className="text-[10px] sm:text-[11px] text-white/50 pl-5">Unity · Unreal · After Effects</div>
                   </div>
                 </div>
 

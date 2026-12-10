@@ -1,87 +1,56 @@
 import { useEffect, useRef } from 'react';
-import { gsap } from 'gsap';
 
+/**
+ * Soft blue glow that follows the mouse on desktop.
+ * The normal system cursor stays visible; this only adds ambient light.
+ */
 const CustomCursor = () => {
-  const dotRef = useRef(null);
-  const ringRef = useRef(null);
-  const spotlightRef = useRef(null);
+  const glowRef = useRef(null);
 
   useEffect(() => {
-    const dot = dotRef.current;
-    const ring = ringRef.current;
-    const spotlight = spotlightRef.current;
+    const glow = glowRef.current;
+    if (!glow) return;
 
-    if (!dot || !ring) return;
-
-    gsap.set([dot, ring], { scale: 0.5, opacity: 0, transformOrigin: "50% 50%" });
-
-    const xToDot = gsap.quickTo(dot, "x", { duration: 0.05, ease: "power2.out" });
-    const yToDot = gsap.quickTo(dot, "y", { duration: 0.05, ease: "power2.out" });
-    
-    const xToRing = gsap.quickTo(ring, "x", { duration: 0.15, ease: "power3.out" });
-    const yToRing = gsap.quickTo(ring, "y", { duration: 0.15, ease: "power3.out" });
+    let frame = 0;
+    let x = 0;
+    let y = 0;
 
     const handleMouseMove = (e) => {
-      const x = e.clientX;
-      const y = e.clientY;
-
-      const dotSize = 12;
-      const ringSize = 48;
-
-      xToDot(x - dotSize / 2);
-      yToDot(y - dotSize / 2);
-      xToRing(x - ringSize / 2);
-      yToRing(y - ringSize / 2);
-
-      if (spotlight) {
-        spotlight.style.transform = `translate3d(${x - 350}px, ${y - 350}px, 0)`;
+      x = e.clientX;
+      y = e.clientY;
+      if (!frame) {
+        frame = requestAnimationFrame(() => {
+          glow.style.transform = `translate3d(${x - 300}px, ${y - 300}px, 0)`;
+          frame = 0;
+        });
       }
     };
+    const show = () => { glow.style.opacity = '1'; };
+    const hide = () => { glow.style.opacity = '0'; };
 
-    const handleMouseEnter = () => {
-      gsap.to([dot, ring], { opacity: 1, scale: 1, duration: 0.3, ease: "power2.out" });
-      if (spotlight) gsap.to(spotlight, { opacity: 1, duration: 0.3 });
-    };
-
-    const handleMouseLeave = () => {
-      gsap.to([dot, ring], { opacity: 0, scale: 0.5, duration: 0.3, ease: "power2.inOut" });
-      if (spotlight) gsap.to(spotlight, { opacity: 0, duration: 0.3 });
-    };
-
-    window.addEventListener("mousemove", handleMouseMove);
-    document.addEventListener("mouseenter", handleMouseEnter);
-    document.addEventListener("mouseleave", handleMouseLeave);
+    window.addEventListener('mousemove', handleMouseMove);
+    document.addEventListener('mouseenter', show);
+    document.addEventListener('mouseleave', hide);
+    window.addEventListener('mousemove', show, { once: true });
 
     return () => {
-      window.removeEventListener("mousemove", handleMouseMove);
-      document.removeEventListener("mouseenter", handleMouseEnter);
-      document.removeEventListener("mouseleave", handleMouseLeave);
+      cancelAnimationFrame(frame);
+      window.removeEventListener('mousemove', handleMouseMove);
+      window.removeEventListener('mousemove', show);
+      document.removeEventListener('mouseenter', show);
+      document.removeEventListener('mouseleave', hide);
     };
   }, []);
 
   return (
-    <>
-      {/* Global Mouse Follower Spotlight Beam */}
-      <div
-        ref={spotlightRef}
-        className="fixed top-0 left-0 w-[700px] h-[700px] rounded-full pointer-events-none z-[9998] opacity-0 transition-opacity duration-300"
-        style={{
-          background: 'radial-gradient(circle, rgba(59,130,246,0.25) 0%, rgba(6,182,212,0.08) 45%, transparent 75%)'
-        }}
-      ></div>
-
-      {/* Global Custom Cursor Dot */}
-      <div
-        ref={dotRef}
-        className="fixed top-0 left-0 z-[9999] pointer-events-none w-3 h-3 bg-blue-500 rounded-full shadow-[0_0_15px_#3B82F6]"
-      ></div>
-
-      {/* Global Custom Cursor Ring */}
-      <div
-        ref={ringRef}
-        className="fixed top-0 left-0 z-[9999] pointer-events-none w-12 h-12 border border-cyan-400/60 rounded-full flex items-center justify-center"
-      ></div>
-    </>
+    <div
+      ref={glowRef}
+      aria-hidden="true"
+      className="fixed top-0 left-0 w-[600px] h-[600px] rounded-full pointer-events-none z-[9998] opacity-0 transition-opacity duration-500"
+      style={{
+        background: 'radial-gradient(circle, rgba(59,130,246,0.12) 0%, rgba(6,182,212,0.05) 40%, transparent 70%)',
+      }}
+    />
   );
 };
 
