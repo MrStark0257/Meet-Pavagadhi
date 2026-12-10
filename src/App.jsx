@@ -1,7 +1,7 @@
 import { useState, lazy, Suspense } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
-import NetflixPreloader from './components/NetflixPreloader';
+import Preloader from './components/Preloader';
 import CustomCursor from './components/CustomCursor';
 import Hero from './components/Hero';
 
@@ -20,7 +20,7 @@ function App() {
   return (
     <main className="bg-[#050505] min-h-screen text-white relative md:cursor-none selection:bg-blue-600 selection:text-white">
       {/* Cinematic Preloader */}
-      {loading && <NetflixPreloader onComplete={() => setLoading(false)} />}
+      {loading && <Preloader onComplete={() => setLoading(false)} />}
 
       {/* Global Mouse Hover Effects & Spotlight across ALL sections (Desktop only) */}
       <div className="hidden md:block">

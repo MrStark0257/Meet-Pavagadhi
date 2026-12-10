@@ -23,7 +23,7 @@ import teamworkImg from '../assets/graphics/illustrations/teamwork-studio-illust
 
 /**
  * =======================================================================
- * STARK VISUAL STUDIO // CATEGORIZED DESIGN VAULT
+ * VISUAL STUDIO // CATEGORIZED DESIGN VAULT
  * -----------------------------------------------------------------------
  * Artworks mapped directly to organized asset folders:
  * - brand-campaigns/
@@ -377,7 +377,7 @@ const GraphicDesign = () => {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-950/40 backdrop-blur-md border border-cyan-400/40 text-xs font-mono uppercase tracking-widest text-cyan-300 shadow-[0_0_15px_rgba(0,240,255,0.2)]">
               <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#00F0FF] animate-pulse"></span>
-              <span>PROTOCOL 04 | STARK VISUAL VAULT</span>
+              <span>PROTOCOL 04 | GRAPHIC DESIGN</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight leading-tight">
@@ -631,7 +631,7 @@ const GraphicDesign = () => {
                     </div>
                   </div>
 
-                  {/* Clean Stark HUD Caption Bar Below Image */}
+                  {/* Clean Caption Bar Below Image */}
                   <div className="p-4 sm:p-5 bg-[#070e1c] border-t border-white/10 space-y-2.5">
                     <div className="flex items-center justify-between gap-2 text-[10px] font-mono uppercase tracking-widest">
                       <span className="text-cyan-400 font-bold truncate">// {art.category}</span>
@@ -680,7 +680,7 @@ const GraphicDesign = () => {
       </div>
 
       {/* =======================================================================
-          STARK HUD // FULL-RESOLUTION ARTWORK LIGHTBOX INSPECTOR
+          FULL-RESOLUTION ARTWORK LIGHTBOX INSPECTOR
          ======================================================================= */}
       {selectedArt && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto">

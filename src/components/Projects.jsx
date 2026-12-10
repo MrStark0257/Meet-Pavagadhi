@@ -9,7 +9,7 @@ import atelierVesperImg from '../assets/projects/atelier-vesper-presentation.web
 
 /**
  * =======================================================================
- * STARK INDUSTRIES // VERIFIED WORK ARCHIVE
+ * VERIFIED WORK ARCHIVE
  * -----------------------------------------------------------------------
  * Verified client & production projects designed and built by Meet Pavagadhi.
  * =======================================================================
@@ -213,7 +213,7 @@ const Projects = () => {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-950/40 backdrop-blur-md border border-cyan-400/40 text-xs font-mono uppercase tracking-widest text-cyan-300 shadow-[0_0_15px_rgba(0,240,255,0.2)]">
               <span className="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#00F0FF] animate-pulse"></span>
-              <span>// STARK WORK ARCHIVE &bull; PRODUCTION PORTFOLIO</span>
+              <span>// SELECTED WORK &bull; PRODUCTION PORTFOLIO</span>
             </div>
 
             <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white tracking-tight leading-tight">
@@ -384,7 +384,7 @@ const Projects = () => {
               </motion.div>
             ))}
 
-            {/* Pending Transmission Companion Card */}
+            {/* Coming Soon Card */}
             <motion.div
               layout
               initial={{ opacity: 0, y: 20 }}
@@ -398,7 +398,7 @@ const Projects = () => {
 
               <div className="space-y-2">
                 <div className="text-[10px] font-mono text-cyan-400 uppercase tracking-widest font-bold">
-                  // TRANSMISSION NODE: PENDING ARCHIVE
+                  // MORE PROJECTS COMING SOON
                 </div>
                 <h3 className="text-lg font-bold text-white">
                   More Exhibits Loading...
@@ -418,7 +418,7 @@ const Projects = () => {
           </AnimatePresence>
         </motion.div>
 
-        {/* Bottom Stark Note */}
+        {/* Bottom Note */}
         <div className="pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-white/40 uppercase tracking-widest">
           <p>// PRODUCTION PORTFOLIO &bull; DESIGNED & CODED BY MEET PAVAGADHI</p>
           <a 

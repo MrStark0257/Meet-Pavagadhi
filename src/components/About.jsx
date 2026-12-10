@@ -74,7 +74,7 @@ const About = () => {
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
             <span className="text-cyan-400 font-bold">PROTOCOL 01</span>
             <span className="text-white/40">|</span>
-            <span className="text-blue-400 font-semibold">STARK SYSTEM DIAGNOSTIC</span>
+            <span className="text-blue-400 font-semibold">ABOUT ME</span>
           </div>
           <h2 className="text-4xl md:text-6xl font-black tracking-tighter text-white">
             CORE ARCHITECTURE <br />
@@ -323,7 +323,7 @@ const About = () => {
                 DEPLOYED WORLDWIDE &bull; FREELANCE & CONTRACT READY
               </span>
               <span className="text-cyan-400/80 font-bold">
-                STARK PROTOCOL 01 VERIFIED
+                BASED IN SURAT, INDIA
               </span>
             </div>
 

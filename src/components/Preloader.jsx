@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 
-const StarkPreloader = ({ onComplete }) => {
+const Preloader = ({ onComplete }) => {
   const preloaderRef = useRef(null);
   const contentRef = useRef(null);
   const reactorRef = useRef(null);
@@ -53,11 +53,11 @@ const StarkPreloader = ({ onComplete }) => {
       className="fixed inset-0 z-[9999] bg-[#030712] flex items-center justify-center select-none overflow-hidden"
     >
       <div ref={contentRef} className="flex flex-col items-center gap-6 text-center px-4">
-        {/* Core Arc Reactor Icon */}
+        {/* Core Icon */}
         <div className="relative w-24 h-24 flex items-center justify-center group">
           {/* Outer Blue Arc Glow */}
           <div className="absolute inset-0 rounded-full bg-blue-500/30 blur-2xl animate-pulse group-hover:bg-cyan-400/40"></div>
-          {/* Rotating Blue Arc Reactor HUD Ring */}
+          {/* Rotating Blue HUD Ring */}
           <div 
             ref={reactorRef}
             className="w-20 h-20 rounded-full border-2 border-dashed border-cyan-400 p-1 flex items-center justify-center shadow-[0_0_30px_#3B82F6] group-hover:border-white transition-colors"
@@ -71,7 +71,7 @@ const StarkPreloader = ({ onComplete }) => {
         {/* Blue Typography */}
         <div className="space-y-2">
           <div className="text-[10px] font-mono uppercase tracking-[0.4em] text-cyan-400 font-bold">
-            // STARK INDUSTRIES &bull; JARVIS OS v8.5
+            // NEXVEDA TECHNOLOGY
           </div>
           <h1 
             className="text-3xl md:text-5xl font-black uppercase tracking-[0.25em] text-white drop-shadow-[0_0_30px_rgba(59,130,246,0.7)]"
@@ -80,7 +80,7 @@ const StarkPreloader = ({ onComplete }) => {
             MEET PAVAGADHI
           </h1>
           <div className="text-[11px] font-mono uppercase tracking-widest text-blue-400 font-medium flex items-center justify-center gap-2">
-            <span>INITIALIZING HUD INTERFACE...</span>
+            <span>LOADING PORTFOLIO...</span>
           </div>
         </div>
 
@@ -89,4 +89,4 @@ const StarkPreloader = ({ onComplete }) => {
   );
 };
 
-export default StarkPreloader;
+export default Preloader;

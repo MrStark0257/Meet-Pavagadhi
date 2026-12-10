@@ -37,7 +37,7 @@ const Hero = () => {
         "-=0.9"
       );
 
-    // Small, subtle floating motion for STARK SCHEMATICS box
+    // Small, subtle floating motion for the skills box
     if (schematicsRef.current) {
       gsap.to(schematicsRef.current, {
         y: -6,
@@ -109,7 +109,7 @@ const Hero = () => {
         {/* Top Marquee Row */}
         <div className="absolute top-[10%] left-0 w-full flex items-center pointer-events-none select-none opacity-10 z-0">
           <div className="flex whitespace-nowrap animate-marquee-reverse-slow">
-            {['3D ANIMATOR // GAME SPECIALIST', 'GRAPHIC DESIGNER // VIDEO EDITOR', 'STARK OS DEVELOPER PROTOCOL', '3D ANIMATOR // GAME SPECIALIST', 'GRAPHIC DESIGNER // VIDEO EDITOR', 'STARK OS DEVELOPER PROTOCOL'].map((role, idx) => (
+            {['3D ANIMATOR // GAME SPECIALIST', 'GRAPHIC DESIGNER // VIDEO EDITOR', 'NEXVEDA TECHNOLOGY // FOUNDER', '3D ANIMATOR // GAME SPECIALIST', 'GRAPHIC DESIGNER // VIDEO EDITOR', 'NEXVEDA TECHNOLOGY // FOUNDER'].map((role, idx) => (
               <span key={idx} className="text-[10vw] md:text-[7vw] font-black text-blue-400 mx-6 md:mx-10 uppercase tracking-tighter mix-blend-overlay">
                 {role} &bull;
               </span>
@@ -120,7 +120,7 @@ const Hero = () => {
         {/* Bottom Marquee Row */}
         <div className="absolute bottom-[12%] left-0 w-full flex items-center pointer-events-none select-none opacity-10 z-0">
           <div className="flex whitespace-nowrap animate-marquee-slow">
-            {['WEB DEVELOPER // REACT ARCHITECT', 'B.SC. IT // DIGITAL CREATIVE', 'MARK LXXXV PROTOCOL', 'WEB DEVELOPER // REACT ARCHITECT', 'B.SC. IT // DIGITAL CREATIVE', 'MARK LXXXV PROTOCOL'].map((role, idx) => (
+            {['WEB DEVELOPER // REACT ARCHITECT', 'B.SC. IT // DIGITAL CREATIVE', 'SURAT // INDIA', 'WEB DEVELOPER // REACT ARCHITECT', 'B.SC. IT // DIGITAL CREATIVE', 'SURAT // INDIA'].map((role, idx) => (
               <span key={idx} className="text-[10vw] md:text-[7vw] font-black text-cyan-400 mx-6 md:mx-10 uppercase tracking-tighter mix-blend-overlay">
                 {role} &bull;
               </span>
@@ -141,16 +141,16 @@ const Hero = () => {
       {/* 3. Main Content Layer */}
       <div ref={contentRef} className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 min-h-screen flex flex-col justify-between pt-24 sm:pt-28 pb-10">
 
-        {/* Top Stark Industries HUD Badge */}
+        {/* Top Status Badge */}
         <div className="hero-anim-item flex items-center justify-between w-full">
           <div className="inline-flex items-center gap-2 sm:gap-2.5 px-3 sm:px-4 py-1.5 rounded bg-black/80 backdrop-blur-2xl border border-blue-500/40 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-white shadow-[0_0_20px_rgba(59,130,246,0.25)]">
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping shadow-[0_0_10px_#00F0FF]"></span>
-            <span className="text-cyan-400 font-bold tracking-wider">STARK HUD v8.5</span>
+            <span className="text-cyan-400 font-bold tracking-wider">MEET OS v2.6</span>
             <span className="text-white/40">|</span>
             <span className="text-blue-400 font-semibold">SYSTEM ONLINE</span>
           </div>
           <div className="hidden md:flex items-center gap-2 text-xs font-mono text-white/60 tracking-wider">
-            <span className="px-2.5 py-0.5 border border-blue-500/30 rounded bg-black/50 text-blue-400">MARK LXXXV PROTOCOL</span>
+            <span className="px-2.5 py-0.5 border border-blue-500/30 rounded bg-black/50 text-blue-400">SURAT, INDIA</span>
             <span className="px-2.5 py-0.5 border border-cyan-500/30 rounded bg-black/50 text-cyan-300">B.SC. IT SPECIALIST</span>
           </div>
         </div>
@@ -162,7 +162,7 @@ const Hero = () => {
           <div className="xl:col-span-5 flex flex-col items-start space-y-4 sm:space-y-5 text-left">
 
             <div className="hero-anim-item flex flex-wrap items-center gap-2.5">
-              <span className="px-2.5 py-0.5 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-black text-[10px] sm:text-xs rounded tracking-widest shadow-[0_0_20px_rgba(59,130,246,0.6)] animate-pulse">STARK PROTOCOL</span>
+              <span className="px-2.5 py-0.5 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-black text-[10px] sm:text-xs rounded tracking-widest shadow-[0_0_20px_rgba(59,130,246,0.6)] animate-pulse">OPEN TO PROJECTS</span>
               <span className="text-cyan-400 text-[10px] sm:text-xs font-mono tracking-widest uppercase">// FOUNDER @ NEXVEDA &bull; 3D &amp; WEB ENGINEER</span>
             </div>
 
@@ -174,7 +174,7 @@ const Hero = () => {
             </h1>
 
             <div className="hero-anim-item flex flex-wrap items-center gap-2 text-[10px] sm:text-xs font-mono text-cyan-400 font-bold">
-              <span className="px-2 py-0.5 bg-blue-500/10 border border-blue-500/30 rounded text-blue-400">ARC REACTOR CORE</span>
+              <span className="px-2 py-0.5 bg-blue-500/10 border border-blue-500/30 rounded text-blue-400">CORE STACK</span>
               <span className="text-white/40">•</span>
               <span className="text-cyan-300">Blender & Maya</span>
               <span className="text-white/40">•</span>
@@ -264,7 +264,7 @@ const Hero = () => {
               <div className="w-[2px] h-8 bg-gradient-to-b from-cyan-400 via-blue-500 to-transparent"></div>
             </div>
 
-            {/* Spinning Arc Reactor Background Halo Ring */}
+            {/* Spinning Background Halo Ring */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] sm:w-[340px] md:w-[420px] h-[280px] sm:h-[340px] md:h-[420px] rounded-full border border-blue-500/25 border-dashed animate-spin pointer-events-none z-0" style={{ animationDuration: '28s' }}></div>
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[240px] sm:w-[280px] md:w-[340px] h-[240px] sm:h-[280px] md:h-[340px] rounded-full border border-cyan-400/30 blur-sm pointer-events-none z-0"></div>
 
@@ -281,16 +281,16 @@ const Hero = () => {
                 </div>
               </div>
 
-              {/* Floating Widget 2: Top-Right Arc Status Badge */}
+              {/* Floating Widget 2: Top-Right Status Badge */}
               <div className="absolute -top-3 right-0 sm:-right-6 md:-right-8 z-40 px-3 py-1.5 sm:px-3.5 sm:py-1.5 bg-[#091122]/95 backdrop-blur-2xl border border-blue-500/60 rounded-2xl shadow-[0_10px_30px_rgba(59,130,246,0.3)] flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
-                <span className="text-[9px] sm:text-[10px] font-mono font-bold text-cyan-300 uppercase tracking-widest">STARK OS v8.5</span>
+                <span className="text-[9px] sm:text-[10px] font-mono font-bold text-cyan-300 uppercase tracking-widest">MEET OS v2.6</span>
               </div>
 
               {/* Floating Widget 3: Bottom-Right Spec Badge */}
               <div className="absolute -bottom-3 right-0 sm:-right-6 md:-right-8 z-40 px-3.5 py-1.5 sm:px-4 sm:py-2 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-2xl shadow-[0_10px_30px_rgba(0,240,255,0.4)] flex items-center gap-2 text-white font-mono text-[9px] sm:text-[10px] font-bold tracking-widest uppercase">
-                <span>ARC CORE</span>
-                <span>⚡ 100%</span>
+                <span>STATUS</span>
+                <span>⚡ ONLINE</span>
               </div>
 
               {/* Electric Neon Cyan & Blue Ambient Glow */}
@@ -328,7 +328,7 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Right Side: Interactive Stark Diagnostic Terminal & Skill Matrix */}
+          {/* Right Side: Skill Matrix */}
           <div className="hero-anim-item lg:col-span-2 lg:max-w-2xl lg:justify-self-center xl:col-span-3 xl:max-w-none flex flex-col items-start space-y-4 text-left w-full">
             <div
               ref={schematicsRef}
@@ -345,7 +345,7 @@ const Hero = () => {
                 {/* Terminal Header */}
                 <div className="flex items-center justify-between pb-3 border-b border-white/10">
                   <div>
-                    <div className="text-[9px] sm:text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-widest">// STARK SCHEMATICS v8.5</div>
+                    <div className="text-[9px] sm:text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-widest">// SKILLS OVERVIEW</div>
                     <div className="text-sm sm:text-base font-black text-white tracking-tight">ENGINEERING SKILL MATRIX</div>
                   </div>
                   <span className="text-[9px] sm:text-[10px] font-mono text-cyan-300 bg-cyan-500/10 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full border border-cyan-400/40 font-bold shadow-[0_0_12px_rgba(0,240,255,0.3)]">
@@ -419,11 +419,11 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* --- STARK INDUSTRIES NAVBAR --- */}
+      {/* --- NAVBAR --- */}
       <header className="absolute top-0 inset-x-0 z-50 w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-5 sm:py-6 flex items-center justify-between pointer-events-auto">
         <div className="text-xl sm:text-2xl font-black text-white tracking-tighter flex items-center gap-2 sm:gap-2.5 drop-shadow-[0_0_20px_rgba(0,240,255,0.8)]">
           <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_12px_#00F0FF] animate-pulse"></span>
-          STARK <span className="text-cyan-400">//</span> MEET
+          MEET <span className="text-cyan-400">//</span> PAVAGADHI
         </div>
 
         {/* Desktop Navigation Links */}
@@ -482,7 +482,7 @@ const Hero = () => {
             href="#contact"
             className="px-5 py-2 rounded bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 hover:from-blue-500 hover:to-cyan-400 text-white font-bold text-xs uppercase tracking-widest transition-all duration-300 shadow-[0_0_25px_rgba(59,130,246,0.6)] hover:scale-105 active:scale-95"
           >
-            INITIATE LINK
+            HIRE ME
           </a>
         </div>
 

@@ -62,7 +62,7 @@ export default async function handler(req, res) {
 
   if (isRateLimited(clientIp)) {
     return res.status(429).json({
-      error: 'Too many transmissions sent. Please wait 15 minutes before trying again.'
+      error: 'Too many messages sent. Please wait 15 minutes before trying again.'
     });
   }
 
@@ -70,7 +70,7 @@ export default async function handler(req, res) {
 
   // 3. Honeypot Anti-Bot Trap (If filled out, pretend success without sending)
   if (website_url_hp && website_url_hp.length > 0) {
-    return res.status(200).json({ success: true, message: 'Transmission dispatched successfully!' });
+    return res.status(200).json({ success: true, message: 'Message sent successfully!' });
   }
 
   // 4. Input Presence Validation
@@ -138,31 +138,31 @@ export default async function handler(req, res) {
     const transporter = nodemailer.createTransport(transporterConfig);
 
     const mailOptions = {
-      from: `"Stark Comms Terminal" <${smtpUser}>`,
+      from: `"Meet Pavagadhi Portfolio" <${smtpUser}>`,
       to: toEmail,
       replyTo: safeEmail,
-      subject: `[Portfolio Signal] Message from ${safeName} (${safeService})`,
+      subject: `[Portfolio] Message from ${safeName} (${safeService})`,
       html: `
         <div style="font-family: Arial, sans-serif; background-color: #050b17; color: #ffffff; padding: 24px; border-radius: 12px; border: 1px solid #00F0FF;">
-          <h2 style="color: #00F0FF; margin-top: 0;">// NEW TRANSMISSION RECEIVED</h2>
-          <p><strong>Agent / Client Name:</strong> ${safeName}</p>
+          <h2 style="color: #00F0FF; margin-top: 0;">New message from your portfolio</h2>
+          <p><strong>Name:</strong> ${safeName}</p>
           <p><strong>Email Address:</strong> <a href="mailto:${safeEmail}" style="color: #38bdf8;">${safeEmail}</a></p>
-          <p><strong>Service / Matrix:</strong> ${safeService}</p>
+          <p><strong>Service:</strong> ${safeService}</p>
           <hr style="border: 0; border-top: 1px solid #1e293b; margin: 20px 0;" />
-          <h4 style="color: #38bdf8;">SPECIFICATIONS:</h4>
+          <h4 style="color: #38bdf8;">Message:</h4>
           <p style="white-space: pre-wrap; background: #030712; padding: 16px; border-radius: 8px; border-left: 4px solid #00F0FF; color: #e2e8f0;">${safeMessage}</p>
           <br />
-          <span style="font-size: 11px; color: #64748b;">STARK HUD &bull; AUTOMATED ENCRYPTED TRANSMISSION PROTOCOL</span>
+          <span style="font-size: 11px; color: #64748b;">Sent from the contact form on meet-pavagadhi.vercel.app</span>
         </div>
       `,
     };
 
     await transporter.sendMail(mailOptions);
 
-    return res.status(200).json({ success: true, message: 'Transmission dispatched successfully!' });
+    return res.status(200).json({ success: true, message: 'Message sent successfully!' });
   } catch (error) {
     // Full details stay in the Vercel logs; visitors only get a generic message
-    console.error('SMTP Transmission Error:', error);
+    console.error('SMTP send error:', error);
     return res.status(500).json({
       error: 'Message could not be sent right now. Please try again later or email me directly.'
     });

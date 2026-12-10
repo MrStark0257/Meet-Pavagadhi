@@ -141,7 +141,7 @@ const Skills = () => {
                opacity: i === 0 ? 1 : 0 
             }}
           >
-            STARK
+            MEET
           </h1>
         ))}
       </div>

@@ -58,7 +58,7 @@ const Contact = () => {
     e.preventDefault();
 
     if (!formData.permission) {
-      alert("Please check the permission box to engage transmission.");
+      alert("Please tick the consent box before sending.");
       return;
     }
 
@@ -83,11 +83,11 @@ const Contact = () => {
           setSubmitted(false);
         }, 6000);
       } else {
-        setErrorMessage(data.error || 'Failed to dispatch transmission.');
+        setErrorMessage(data.error || 'Message could not be sent. Please try again.');
       }
     } catch (err) {
-      console.error('Transmission error:', err);
-      setErrorMessage('Network error while dispatching transmission.');
+      console.error('Contact form error:', err);
+      setErrorMessage('Network error. Please check your connection and try again.');
     } finally {
       setIsSubmitting(false);
     }
@@ -115,13 +115,13 @@ const Contact = () => {
         <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-blue-500/20 text-xs font-mono text-cyan-400">
           <div className="flex items-center gap-3">
             <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_12px_#00F0FF] animate-pulse"></span>
-            <span className="font-bold tracking-widest uppercase">// STARK COMMS LINK v9.2</span>
+            <span className="font-bold tracking-widest uppercase">// GET IN TOUCH</span>
             <span className="text-white/30">|</span>
-            <span className="text-white/70">SIGNAL: 99.8% ENCRYPTED</span>
+            <span className="text-white/70">REPLY WITHIN 2 HOURS</span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-[11px] text-white/50 tracking-widest uppercase">
             <span>LOC: 21.1702° N, 72.8311° E</span>
-            <span>SYSTEM: STARK HUD</span>
+            <span>SURAT, GUJARAT, INDIA</span>
           </div>
         </div>
 
@@ -138,12 +138,12 @@ const Contact = () => {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-white/10">
             <div className="space-y-2">
               <span className="text-[10px] font-mono font-bold text-cyan-400 bg-blue-500/10 px-3 py-1 rounded border border-blue-500/30 uppercase tracking-widest">
-                TRANSMISSION TERMINAL
+                CONTACT
               </span>
               <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-                SEND DIRECT <br />
+                LET'S WORK <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-300 to-indigo-400 drop-shadow-[0_0_30px_rgba(59,130,246,0.4)]">
-                  SIGNAL & SPECIFICATIONS.
+                  TOGETHER.
                 </span>
               </h2>
             </div>
@@ -159,7 +159,7 @@ const Contact = () => {
             <div className="lg:col-span-4 space-y-4 sm:space-y-5">
               
               <div className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-wider">
-                // SELECT CHANNEL NODE
+                // REACH ME DIRECTLY
               </div>
 
               {/* Calendly Booking Node (Highlighted Direct Scheduling) */}
@@ -179,7 +179,7 @@ const Contact = () => {
                   <div className="overflow-hidden">
                     <span className="text-[10px] font-mono text-cyan-300 uppercase tracking-widest block font-bold flex items-center gap-1.5">
                       <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-ping"></span>
-                      NODE F // CALENDLY 1-ON-1
+                      CALENDLY // 1-ON-1
                     </span>
                     <span className="text-sm font-black text-white group-hover:text-cyan-300 transition-colors block leading-tight">
                       Schedule 30-Min Call
@@ -206,7 +206,7 @@ const Contact = () => {
                   </svg>
                 </div>
                 <div className="overflow-hidden">
-                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE A // TELEPHONY</span>
+                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">PHONE</span>
                   <a href="tel:+919824999054" className="text-sm font-bold text-white hover:text-cyan-300 transition-colors">+91-9824999054</a>
                 </div>
               </div>
@@ -226,7 +226,7 @@ const Contact = () => {
                   </svg>
                 </div>
                 <div className="overflow-hidden">
-                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE B // ENCRYPTED MAIL</span>
+                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">EMAIL</span>
                   <a href="mailto:haneypavagadhi1234@gmail.com" className="text-xs sm:text-sm font-bold text-white hover:text-cyan-300 transition-colors break-all block">
                     haneypavagadhi1234@gmail.com
                   </a>
@@ -249,7 +249,7 @@ const Contact = () => {
                   </svg>
                 </div>
                 <div className="overflow-hidden">
-                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE C // GEO COORDINATES</span>
+                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">LOCATION</span>
                   <span className="text-sm font-bold text-white">Surat, Gujarat, India</span>
                 </div>
               </div>
@@ -267,7 +267,7 @@ const Contact = () => {
                   </svg>
                 </div>
                 <div className="overflow-hidden">
-                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE D // GITHUB REPOSITORY</span>
+                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">GITHUB</span>
                   <span className="text-xs sm:text-sm font-bold text-white group-hover:text-cyan-300 transition-colors truncate block">
                     github.com/MrStark0257
                   </span>
@@ -287,7 +287,7 @@ const Contact = () => {
                   </svg>
                 </div>
                 <div className="overflow-hidden">
-                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">NODE E // LINKEDIN TRANSMISSION</span>
+                  <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest block">LINKEDIN</span>
                   <span className="text-xs sm:text-sm font-bold text-white group-hover:text-cyan-300 transition-colors break-all block">
                     linkedin.com/in/meet-pavagadhi-66087a205
                   </span>
@@ -296,9 +296,9 @@ const Contact = () => {
 
               {/* Live Core Specs Box */}
               <div className="p-4 sm:p-5 rounded-2xl bg-[#030712]/90 border border-blue-500/30 text-xs font-mono space-y-2">
-                <div className="text-cyan-400 font-bold uppercase tracking-wider">// SYSTEM DISPATCH</div>
-                <div className="text-white/70">AVAILABILITY: FREELANCE & FULL-TIME</div>
-                <div className="text-white/50 text-[11px]">AVG RESPONSE TIME: &lt; 2 HOURS</div>
+                <div className="text-cyan-400 font-bold uppercase tracking-wider">// AVAILABILITY</div>
+                <div className="text-white/70">OPEN TO: FREELANCE & FULL-TIME</div>
+                <div className="text-white/50 text-[11px]">USUAL REPLY TIME: &lt; 2 HOURS</div>
               </div>
 
             </div>
@@ -333,9 +333,9 @@ const Contact = () => {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <h3 className="text-2xl font-black text-white tracking-widest">TRANSMISSION DISPATCHED</h3>
+                  <h3 className="text-2xl font-black text-white tracking-widest">MESSAGE SENT</h3>
                   <p className="text-xs sm:text-sm text-cyan-300 font-mono max-w-md px-4">
-                    Signal parameters locked! Thank you {formData.name}. Meet Pavagadhi will execute response protocol shortly.
+                    Message sent! Thank you {formData.name}, I'll get back to you shortly.
                   </p>
                 </div>
               ) : (
@@ -356,7 +356,7 @@ const Contact = () => {
                   {/* Service Selector Tabs */}
                   <div className="space-y-2">
                     <label className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-wider block">
-                      // SELECT PROJECT CAPABILITY MATRIX
+                      // WHAT DO YOU NEED?
                     </label>
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                       {servicesList.map((service, idx) => (
@@ -380,14 +380,14 @@ const Contact = () => {
                     {/* Name Input */}
                     <div className="space-y-2">
                       <label htmlFor="name" className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-wider block">
-                        AGENT / CLIENT NAME *
+                        YOUR NAME *
                       </label>
                       <input 
                         type="text" 
                         id="name"
                         value={formData.name}
                         onChange={handleChange}
-                        placeholder="ENTER YOUR NAME" 
+                        placeholder="Your full name" 
                         required
                         className="w-full bg-[#030712] border border-blue-500/30 rounded-xl px-4 py-3.5 text-sm text-white font-mono focus:outline-none focus:border-cyan-400 focus:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all placeholder-white/30"
                       />
@@ -396,14 +396,14 @@ const Contact = () => {
                     {/* Email Input */}
                     <div className="space-y-2">
                       <label htmlFor="email" className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-wider block">
-                        RETURN EMAIL ADDRESS *
+                        YOUR EMAIL *
                       </label>
                       <input 
                         type="email" 
                         id="email"
                         value={formData.email}
                         onChange={handleChange}
-                        placeholder="NAME@DOMAIN.COM" 
+                        placeholder="you@example.com" 
                         required
                         className="w-full bg-[#030712] border border-blue-500/30 rounded-xl px-4 py-3.5 text-sm text-white font-mono focus:outline-none focus:border-cyan-400 focus:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all placeholder-white/30"
                       />
@@ -413,13 +413,13 @@ const Contact = () => {
                   {/* Message Input */}
                   <div className="space-y-2">
                     <label htmlFor="message" className="text-xs font-mono text-cyan-400 font-bold uppercase tracking-wider block">
-                      TRANSMISSION SPECIFICATIONS & SCOPE *
+                      PROJECT DETAILS *
                     </label>
                     <textarea 
                       id="message"
                       value={formData.message}
                       onChange={handleChange}
-                      placeholder="ENTER PROJECT REQUIREMENTS, DELIVERABLES, OR TIMELINE..." 
+                      placeholder="Tell me about your project, what you need and your timeline..." 
                       rows={5}
                       required
                       className="w-full bg-[#030712] border border-blue-500/30 rounded-xl px-4 py-3.5 text-sm text-white font-mono focus:outline-none focus:border-cyan-400 focus:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all placeholder-white/30 resize-none"
@@ -437,7 +437,7 @@ const Contact = () => {
                       style={{ accentColor: "#00F0FF" }}
                     />
                     <label htmlFor="permission" className="text-xs text-white/70 font-mono leading-relaxed cursor-pointer select-none">
-                      AUTHORIZE TRANSMISSION & DIRECT COMMUNICATIONS PROTOCOL.
+                      I agree to be contacted about my enquiry.
                     </label>
                   </div>
 
@@ -454,7 +454,7 @@ const Contact = () => {
                     disabled={isSubmitting}
                     className="w-full py-4 px-4 rounded-xl bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-600 hover:from-blue-500 hover:to-cyan-400 text-white font-mono font-bold uppercase tracking-[0.08em] sm:tracking-[0.2em] text-[11px] sm:text-xs flex items-center justify-center gap-2.5 transition-all duration-300 shadow-[0_0_35px_rgba(59,130,246,0.6)] hover:scale-[1.01] active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed overflow-hidden"
                   >
-                    <span className="text-center leading-tight">{isSubmitting ? 'DISPATCHING TRANSMISSION...' : 'ENGAGE TRANSMISSION PROTOCOL'}</span>
+                    <span className="text-center leading-tight">{isSubmitting ? 'SENDING...' : 'SEND MESSAGE'}</span>
                     <svg className={`w-4 h-4 shrink-0 ${isSubmitting ? 'animate-spin' : 'animate-pulse'}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       {isSubmitting ? (
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 4v1m0 14v1m8-8h-1M5 8h-1m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707" />
@@ -475,7 +475,7 @@ const Contact = () => {
       </div>
 
       {/* =======================================================================
-          STARK HUD // CALENDLY INTERACTIVE SCHEDULER MODAL
+          CALENDLY SCHEDULER MODAL
          ======================================================================= */}
       {isCalendlyModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
@@ -492,7 +492,7 @@ const Contact = () => {
               <div className="flex items-center gap-2.5">
                 <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_10px_#00F0FF] animate-pulse"></span>
                 <span className="text-xs font-mono font-bold text-white/90 uppercase tracking-widest">
-                  STARK SCHEDULER <span className="text-cyan-400">//</span> 30-MIN 1-ON-1 CONSULTATION
+                  BOOK A CALL <span className="text-cyan-400">//</span> 30-MIN 1-ON-1 CONSULTATION
                 </span>
               </div>
 
@@ -530,7 +530,7 @@ const Contact = () => {
 
             {/* Modal Footer Bar */}
             <div className="px-6 py-3 bg-[#0a1426] border-t border-white/10 flex items-center justify-between text-[11px] font-mono text-white/50">
-              <span>POWERED BY CALENDLY TRANSMISSION ENGINE</span>
+              <span>POWERED BY CALENDLY</span>
               <span className="text-cyan-400 font-bold">INSTANT GOOGLE MEET CONFIRMATION</span>
             </div>
           </div>
