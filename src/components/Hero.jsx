@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import pictureImg from '../assets/Portfolio/picture.webp';
-import { playHoverSFX, playClickSFX } from '../utils/sfx';
 
 const Hero = () => {
   const sectionRef = useRef(null);
@@ -192,8 +191,6 @@ const Hero = () => {
             <div className="hero-anim-item flex flex-wrap items-center gap-3 sm:gap-4 pt-2 w-full sm:w-auto">
               <a
                 href="#projects"
-                onMouseEnter={playHoverSFX}
-                onClick={playClickSFX}
                 className="flex-1 sm:flex-initial px-6 sm:px-8 py-3.5 bg-gradient-to-r from-blue-600 via-cyan-500 to-blue-700 hover:from-blue-500 hover:to-cyan-400 text-white font-bold text-xs uppercase tracking-widest rounded transition-all duration-300 shadow-[0_0_30px_rgba(59,130,246,0.5)] flex items-center justify-center gap-2 hover:scale-105 active:scale-95 text-center"
               >
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -203,8 +200,6 @@ const Hero = () => {
               </a>
               <a
                 href="#contact"
-                onMouseEnter={playHoverSFX}
-                onClick={playClickSFX}
                 className="flex-1 sm:flex-initial px-6 sm:px-8 py-3.5 bg-neutral-900/80 text-white border border-white/20 font-bold text-xs uppercase tracking-widest rounded hover:bg-neutral-800 transition-all duration-300 shadow-xl backdrop-blur-md flex items-center justify-center gap-2 hover:scale-105 active:scale-95 text-center"
               >
                 <svg className="w-4 h-4 fill-none stroke-current stroke-2" viewBox="0 0 24 24">
@@ -223,8 +218,6 @@ const Hero = () => {
                   rel="noopener noreferrer"
                   aria-label="GitHub Profile"
                   title="GitHub: MrStark0257"
-                  onMouseEnter={playHoverSFX}
-                  onClick={playClickSFX}
                   className="p-3.5 bg-neutral-900/80 text-white/80 hover:text-cyan-400 border border-white/20 rounded hover:border-cyan-400/60 hover:bg-neutral-800 transition-all duration-300 shadow-xl backdrop-blur-md hover:scale-105 active:scale-95 flex items-center justify-center"
                 >
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -237,8 +230,6 @@ const Hero = () => {
                   rel="noopener noreferrer"
                   aria-label="LinkedIn Profile"
                   title="LinkedIn: Meet Pavagadhi"
-                  onMouseEnter={playHoverSFX}
-                  onClick={playClickSFX}
                   className="p-3.5 bg-neutral-900/80 text-white/80 hover:text-cyan-400 border border-white/20 rounded hover:border-cyan-400/60 hover:bg-neutral-800 transition-all duration-300 shadow-xl backdrop-blur-md hover:scale-105 active:scale-95 flex items-center justify-center"
                 >
                   <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
@@ -251,8 +242,6 @@ const Hero = () => {
                   rel="noopener noreferrer"
                   aria-label="Schedule 30-Min Call on Calendly"
                   title="Calendly: Schedule 30-Min Call"
-                  onMouseEnter={playHoverSFX}
-                  onClick={playClickSFX}
                   className="p-3.5 bg-neutral-900/80 text-cyan-300 hover:text-cyan-400 border border-cyan-400/40 rounded hover:border-cyan-400 hover:bg-neutral-800 transition-all duration-300 shadow-xl backdrop-blur-md hover:scale-105 active:scale-95 flex items-center justify-center"
                 >
                   <svg className="w-4 h-4 fill-none stroke-current" viewBox="0 0 24 24">
@@ -277,7 +266,7 @@ const Hero = () => {
 
             {/* Spinning Arc Reactor Background Halo Ring */}
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] sm:w-[340px] md:w-[420px] h-[280px] sm:h-[340px] md:h-[420px] rounded-full border border-blue-500/25 border-dashed animate-spin pointer-events-none z-0" style={{ animationDuration: '28s' }}></div>
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[240px] sm:w-[280px] md:w-[340px] h-[240px] sm:h-[280px] md:h-[340px] rounded-full border border-cyan-400/30 blur-sm pointer-events-none z-0 animate-pulse"></div>
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[240px] sm:w-[280px] md:w-[340px] h-[240px] sm:h-[280px] md:h-[340px] rounded-full border border-cyan-400/30 blur-sm pointer-events-none z-0"></div>
 
             <div
               ref={cardRef}
@@ -346,7 +335,7 @@ const Hero = () => {
               className="relative group w-full transition-all duration-500 hover:scale-[1.02]"
             >
               {/* Glowing Cyber Accent Ring */}
-              <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-600 to-cyan-400 rounded-3xl blur-md opacity-50 group-hover:opacity-100 transition-opacity duration-500 animate-pulse"></div>
+              <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-600 to-cyan-400 rounded-3xl blur-md opacity-50 group-hover:opacity-100 transition-opacity duration-500"></div>
 
               <div className="relative p-5 sm:p-6 bg-[#080e1e]/95 backdrop-blur-3xl border border-blue-500/40 rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.9)] group-hover:border-cyan-400 transition-colors duration-500 overflow-hidden space-y-4 sm:space-y-5">
 

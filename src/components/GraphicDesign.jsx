@@ -1,6 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
-import { playClickSFX, playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
 
 // Organized folder imports: brand-campaigns/
 import lakmeImg from '../assets/graphics/brand-campaigns/lakme-party-campaign.webp';
@@ -288,36 +287,30 @@ const GraphicDesign = () => {
     : -1;
 
   const handleOpenFolder = (folderId) => {
-    playOpenHUDSFX();
     setShowAllFlat(false);
     setActiveFolderId(folderId);
   };
 
   const handleBackToFolders = () => {
-    playClickSFX();
     setActiveFolderId(null);
     setShowAllFlat(false);
   };
 
   const handleToggleFlatAll = () => {
-    playClickSFX();
     setActiveFolderId(null);
     setShowAllFlat((prev) => !prev);
   };
 
   const handleOpenLightbox = (item) => {
-    playOpenHUDSFX();
     setSelectedArt(item);
   };
 
   const handleCloseLightbox = useCallback(() => {
-    playClickSFX();
     setSelectedArt(null);
   }, []);
 
   const handleNavigate = useCallback((direction) => {
     if (!selectedArt || visibleWorks.length <= 1) return;
-    playClickSFX();
     const currentIdx = visibleWorks.findIndex((item) => item.id === selectedArt.id);
     if (currentIdx === -1) return;
     const nextIdx = (currentIdx + direction + visibleWorks.length) % visibleWorks.length;
@@ -403,7 +396,6 @@ const GraphicDesign = () => {
           <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
             <button
               onClick={handleBackToFolders}
-              onMouseEnter={playHoverSFX}
               className={`px-4 py-2 rounded-xl border transition-all flex items-center gap-2 uppercase tracking-wider font-bold ${
                 !activeFolderId && !showAllFlat
                   ? 'bg-cyan-500/20 border-cyan-400 text-cyan-300 shadow-[0_0_18px_rgba(0,240,255,0.25)]'
@@ -418,7 +410,6 @@ const GraphicDesign = () => {
 
             <button
               onClick={handleToggleFlatAll}
-              onMouseEnter={playHoverSFX}
               className={`px-4 py-2 rounded-xl border transition-all flex items-center gap-2 uppercase tracking-wider font-bold ${
                 showAllFlat && !activeFolderId
                   ? 'bg-cyan-500/20 border-cyan-400 text-cyan-300 shadow-[0_0_18px_rgba(0,240,255,0.25)]'
@@ -452,7 +443,6 @@ const GraphicDesign = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.35, delay: fIdx * 0.06 }}
                   onClick={() => handleOpenFolder(folder.id)}
-                  onMouseEnter={playHoverSFX}
                   className="group relative cursor-pointer flex flex-col"
                 >
                   {/* Top Shaped Folder Tab */}
@@ -576,7 +566,6 @@ const GraphicDesign = () => {
               <div className="flex flex-wrap items-center gap-3 text-xs font-mono">
                 <button
                   onClick={handleBackToFolders}
-                  onMouseEnter={playHoverSFX}
                   className="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-cyan-500/20 border border-white/15 hover:border-cyan-400/60 text-white hover:text-cyan-300 font-bold uppercase tracking-wider transition-all flex items-center gap-1.5"
                 >
                   <span>←</span>
@@ -605,7 +594,6 @@ const GraphicDesign = () => {
                     <button
                       key={folder.id}
                       onClick={() => handleOpenFolder(folder.id)}
-                      onMouseEnter={playHoverSFX}
                       className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider whitespace-nowrap border transition-all flex items-center gap-1.5 ${
                         isCurrent
                           ? 'bg-gradient-to-r from-blue-600/90 to-cyan-500/90 border-cyan-400 text-white font-bold shadow-[0_0_15px_rgba(0,240,255,0.3)]'
@@ -629,7 +617,6 @@ const GraphicDesign = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.35, delay: Math.min(index * 0.05, 0.25) }}
                   onClick={() => handleOpenLightbox(art)}
-                  onMouseEnter={playHoverSFX}
                   className={`break-inside-avoid ${isMasonryLayout ? 'mb-6' : ''} group relative rounded-2xl bg-[#070e1c]/95 border border-blue-500/25 hover:border-cyan-400/80 overflow-hidden transition-all duration-500 hover:shadow-[0_15px_45px_rgba(0,240,255,0.18)] cursor-pointer flex flex-col`}
                 >
                   {/* Full-Bleed Uncropped Artwork Canvas */}

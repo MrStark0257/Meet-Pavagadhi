@@ -64,7 +64,7 @@ const CustomCursor = () => {
       {/* Global Mouse Follower Spotlight Beam */}
       <div
         ref={spotlightRef}
-        className="fixed top-0 left-0 w-[700px] h-[700px] rounded-full pointer-events-none z-[9998] opacity-0 blur-[100px] transition-opacity duration-300"
+        className="fixed top-0 left-0 w-[700px] h-[700px] rounded-full pointer-events-none z-[9998] opacity-0 transition-opacity duration-300"
         style={{
           background: 'radial-gradient(circle, rgba(59,130,246,0.25) 0%, rgba(6,182,212,0.08) 45%, transparent 75%)'
         }}
@@ -79,7 +79,7 @@ const CustomCursor = () => {
       {/* Global Custom Cursor Ring */}
       <div
         ref={ringRef}
-        className="fixed top-0 left-0 z-[9999] pointer-events-none w-12 h-12 border border-cyan-400/60 rounded-full flex items-center justify-center backdrop-blur-[1px]"
+        className="fixed top-0 left-0 z-[9999] pointer-events-none w-12 h-12 border border-cyan-400/60 rounded-full flex items-center justify-center"
       ></div>
     </>
   );

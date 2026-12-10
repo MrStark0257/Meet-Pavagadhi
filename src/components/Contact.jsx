@@ -1,5 +1,4 @@
 import { useRef, useState, useEffect } from 'react';
-import { playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
 
 const Contact = () => {
   const ref = useRef(null);
@@ -52,7 +51,6 @@ const Contact = () => {
   };
 
   const handleOpenCalendly = () => {
-    playOpenHUDSFX();
     setIsCalendlyModalOpen(true);
   };
 
@@ -167,7 +165,6 @@ const Contact = () => {
               {/* Calendly Booking Node (Highlighted Direct Scheduling) */}
               <div 
                 onClick={handleOpenCalendly}
-                onMouseEnter={playHoverSFX}
                 className="p-5 rounded-2xl border transition-all duration-300 cursor-pointer flex items-center justify-between gap-3 bg-gradient-to-r from-blue-950/70 via-cyan-950/40 to-blue-950/70 border-cyan-400/60 hover:border-cyan-300 hover:shadow-[0_0_35px_rgba(0,240,255,0.3)] group hover:scale-[1.01]"
               >
                 <div className="flex items-center gap-3.5 overflow-hidden">

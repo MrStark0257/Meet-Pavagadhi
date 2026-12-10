@@ -1,39 +1,19 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
-import { playOpenHUDSFX } from '../utils/sfx';
 
 const StarkPreloader = ({ onComplete }) => {
   const preloaderRef = useRef(null);
   const contentRef = useRef(null);
   const reactorRef = useRef(null);
 
-  const handlePlaySound = () => {
-    playOpenHUDSFX();
-  };
-
   useEffect(() => {
-    // Play sleek high-tech HUD opening sound effect on load
-    playOpenHUDSFX();
-
-    // Trigger opening sound effect on early user gesture
-    const handleGesture = () => {
-      playOpenHUDSFX();
-      window.removeEventListener('click', handleGesture);
-      window.removeEventListener('touchstart', handleGesture);
-      window.removeEventListener('keydown', handleGesture);
-    };
-
-    window.addEventListener('click', handleGesture);
-    window.addEventListener('touchstart', handleGesture);
-    window.addEventListener('keydown', handleGesture);
-
     const tl = gsap.timeline({
       onComplete: () => {
         if (onComplete) onComplete();
       }
     });
 
-    gsap.to(reactorRef.current, {
+    const spin = gsap.to(reactorRef.current, {
       rotation: 360,
       duration: 3,
       repeat: -1,
@@ -60,10 +40,10 @@ const StarkPreloader = ({ onComplete }) => {
         ease: "power2.inOut"
       });
 
+    // Stop the endless reactor spin once the preloader is gone
     return () => {
-      window.removeEventListener('click', handleGesture);
-      window.removeEventListener('touchstart', handleGesture);
-      window.removeEventListener('keydown', handleGesture);
+      tl.kill();
+      spin.kill();
     };
   }, [onComplete]);
 
@@ -74,11 +54,7 @@ const StarkPreloader = ({ onComplete }) => {
     >
       <div ref={contentRef} className="flex flex-col items-center gap-6 text-center px-4">
         {/* Core Arc Reactor Icon */}
-        <div 
-          onClick={handlePlaySound}
-          className="relative w-24 h-24 flex items-center justify-center cursor-pointer group"
-          title="Click to play HUD Opening Sound"
-        >
+        <div className="relative w-24 h-24 flex items-center justify-center group">
           {/* Outer Blue Arc Glow */}
           <div className="absolute inset-0 rounded-full bg-blue-500/30 blur-2xl animate-pulse group-hover:bg-cyan-400/40"></div>
           {/* Rotating Blue Arc Reactor HUD Ring */}

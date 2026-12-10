@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { playClickSFX, playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
 import fetcImg from '../assets/projects/fetc-presentation.webp';
 import auraVoyageImg from '../assets/projects/auravoyage-presentation.webp';
 import verdoraImg from '../assets/projects/verdora-presentation.webp';
@@ -178,17 +177,14 @@ const Projects = () => {
   }, []);
 
   const handleOpenModal = (project) => {
-    playOpenHUDSFX();
     setSelectedProject(project);
   };
 
   const handleCloseModal = () => {
-    playClickSFX();
     setSelectedProject(null);
   };
 
   const handleTabClick = (category) => {
-    playClickSFX();
     setActiveCategory(category);
   };
 
@@ -252,7 +248,6 @@ const Projects = () => {
               <button
                 key={category}
                 onClick={() => handleTabClick(category)}
-                onMouseEnter={playHoverSFX}
                 className={`relative px-4 sm:px-5 py-2.5 rounded-xl text-xs font-mono uppercase tracking-wider whitespace-nowrap transition-all duration-300 flex items-center gap-2 border ${
                   isActive
                     ? 'text-white border-cyan-400 bg-gradient-to-r from-blue-600/90 via-cyan-500/90 to-blue-700/90 shadow-[0_0_20px_rgba(0,240,255,0.4)] font-bold scale-[1.02]'
@@ -362,7 +357,6 @@ const Projects = () => {
                     <div className="flex items-center justify-between gap-3 pt-1">
                       <button
                         onClick={() => handleOpenModal(project)}
-                        onMouseEnter={playHoverSFX}
                         className="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-blue-600/80 to-cyan-500/80 hover:from-blue-500 hover:to-cyan-400 text-white font-mono text-xs font-bold uppercase tracking-wider transition-all duration-300 shadow-[0_0_15px_rgba(59,130,246,0.3)] hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-2"
                       >
                         <span>VIEW DETAILS</span>
@@ -376,8 +370,6 @@ const Projects = () => {
                           rel="noopener noreferrer"
                           aria-label="Visit Live Website"
                           title="Visit Live Website"
-                          onMouseEnter={playHoverSFX}
-                          onClick={playClickSFX}
                           className="px-3.5 py-2.5 rounded-xl bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 hover:text-white hover:border-cyan-400 hover:bg-cyan-500/20 transition-all flex items-center gap-1.5 text-xs font-mono font-bold"
                         >
                           <span>LIVE</span>
@@ -418,8 +410,6 @@ const Projects = () => {
 
               <a
                 href="#contact"
-                onMouseEnter={playHoverSFX}
-                onClick={playClickSFX}
                 className="px-5 py-2.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-cyan-400/50 hover:bg-cyan-500/10 text-xs font-mono text-cyan-300 hover:text-white uppercase tracking-wider transition-all"
               >
                 REQUEST CUSTOM DEMO →
@@ -476,7 +466,6 @@ const Projects = () => {
 
                 <button
                   onClick={handleCloseModal}
-                  onMouseEnter={playHoverSFX}
                   className="w-8 h-8 rounded-xl bg-white/5 hover:bg-red-500/20 text-white/70 hover:text-red-400 transition-all border border-white/10 flex items-center justify-center text-xs font-mono"
                   aria-label="Close Project Modal"
                 >
