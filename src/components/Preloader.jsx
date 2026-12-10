@@ -50,6 +50,7 @@ const Preloader = ({ onComplete }) => {
   return (
     <div
       ref={preloaderRef}
+      aria-hidden="true"
       className="fixed inset-0 z-[9999] bg-[#030712] flex items-center justify-center select-none overflow-hidden"
     >
       <div ref={contentRef} className="flex flex-col items-center gap-6 text-center px-4">
@@ -73,12 +74,12 @@ const Preloader = ({ onComplete }) => {
           <div className="text-[10px] font-mono uppercase tracking-[0.4em] text-cyan-400 font-bold">
             // NEXVEDA TECHNOLOGY
           </div>
-          <h1 
+          <div
             className="text-3xl md:text-5xl font-black uppercase tracking-[0.25em] text-white drop-shadow-[0_0_30px_rgba(59,130,246,0.7)]"
             style={{ fontFamily: "'Bebas Neue', 'Impact', sans-serif" }}
           >
             MEET PAVAGADHI
-          </h1>
+          </div>
           <div className="text-[11px] font-mono uppercase tracking-widest text-blue-400 font-medium flex items-center justify-center gap-2">
             <span>LOADING PORTFOLIO...</span>
           </div>

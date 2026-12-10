@@ -130,10 +130,11 @@ const Skills = () => {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-blue-600/10 rounded-full blur-[200px] pointer-events-none z-0" />
       
       {/* Dynamic Background Watermark Typography */}
-      <div className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none">
+      <div className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none" aria-hidden="true">
         {skillCategories.map((_, i) => (
-          <h1 
+          <div
             key={`text-${i}`}
+            aria-hidden="true"
             ref={el => textRefs.current[i] = el}
             className="absolute text-[22vw] md:text-[18vw] font-black uppercase text-transparent leading-none tracking-tighter mix-blend-overlay"
             style={{ 
@@ -142,7 +143,7 @@ const Skills = () => {
             }}
           >
             MEET
-          </h1>
+          </div>
         ))}
       </div>
 
