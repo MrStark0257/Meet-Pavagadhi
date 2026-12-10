@@ -23,7 +23,7 @@ const Footer = ({ linkBase = "" }) => {
             <a href={`${linkBase}#skills`} className="hover:text-blue-400 transition-colors">Skills</a>
             <a href={`${linkBase}#projects`} className="hover:text-blue-400 transition-colors">Projects</a>
             <a href={`${linkBase}#graphics`} className="hover:text-blue-400 transition-colors">Graphics</a>
-            <a href={`${linkBase}#contact`} className="hover:text-blue-400 transition-colors">Contact</a>
+            <a href="#contact" className="hover:text-blue-400 transition-colors">Contact</a>
           </nav>
         </div>
 

@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import CustomCursor from '../components/CustomCursor';
 import Footer from '../components/Footer';
+import Contact from '../components/Contact';
 import { projectsData, projectPath } from '../data/projects';
 
 const SectionLabel = ({ children }) => (
@@ -31,7 +32,7 @@ const ProjectPage = ({ project }) => {
           <nav className="flex items-center gap-3 sm:gap-5 text-[11px] sm:text-xs font-mono uppercase tracking-widest">
             <a href="/#projects" className="text-white/70 hover:text-cyan-300 transition-colors">← All projects</a>
             <a
-              href="/#contact"
+              href="#contact"
               className="hidden sm:inline-flex px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold hover:from-blue-500 hover:to-cyan-400 transition-colors"
             >
               Hire me
@@ -89,7 +90,7 @@ const ProjectPage = ({ project }) => {
                 </a>
               )}
               <a
-                href="/#contact"
+                href="#contact"
                 className="px-6 py-3 rounded-xl bg-white/[0.04] border border-white/15 hover:border-cyan-400/50 text-white/80 hover:text-white font-mono text-xs font-bold uppercase tracking-wider transition-colors"
               >
                 Start a similar project
@@ -194,7 +195,7 @@ const ProjectPage = ({ project }) => {
             </div>
             <div className="flex flex-wrap gap-3">
               <a
-                href="/#contact"
+                href="#contact"
                 className="px-6 py-3 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-mono text-xs font-bold uppercase tracking-wider transition-colors"
               >
                 Send a message
@@ -241,6 +242,9 @@ const ProjectPage = ({ project }) => {
           </section>
         </div>
       </article>
+
+      {/* Contact form right on this page, so visitors never lose their place */}
+      <Contact defaultService="FULL-STACK WEB DEV" />
 
       <Footer linkBase="/" />
 

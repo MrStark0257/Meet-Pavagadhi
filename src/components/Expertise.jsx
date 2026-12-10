@@ -147,7 +147,7 @@ const Expertise = () => {
     <section
       id="expertise"
       ref={containerRef}
-      className="relative w-full h-[100dvh] min-h-[580px] bg-[#030712] text-white py-4 sm:py-6 md:py-12 px-4 sm:px-6 md:px-12 overflow-hidden flex flex-col justify-between"
+      className="relative w-full h-[100dvh] min-h-[580px] bg-[#030712] text-white pt-16 pb-4 sm:pt-20 sm:pb-6 md:pt-24 md:pb-12 px-4 sm:px-6 md:px-12 overflow-hidden flex flex-col justify-between"
     >
       {/* Ambient Background Glow */}
       <div className="absolute top-1/3 left-1/4 w-[550px] h-[550px] bg-blue-600/10 rounded-full blur-[180px] pointer-events-none z-0" />

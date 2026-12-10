@@ -8,6 +8,15 @@ const Hero = () => {
   const contentRef = useRef(null);
   const schematicsRef = useRef(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Navbar background appears once the visitor scrolls past the top
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -375,8 +384,13 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* --- NAVBAR --- */}
-      <header className="absolute top-0 inset-x-0 z-50 w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-5 sm:py-6 flex items-center justify-between pointer-events-auto">
+      {/* --- NAVBAR (stays on screen; gets a background once the page scrolls) --- */}
+      <div
+        className={`fixed top-0 inset-x-0 z-40 transition-[background-color,border-color,backdrop-filter] duration-300 border-b ${
+          scrolled ? 'bg-[#050505]/85 backdrop-blur-md border-white/10' : 'bg-transparent border-transparent'
+        }`}
+      >
+      <header className={`relative w-full max-w-7xl mx-auto px-4 sm:px-6 md:px-12 flex items-center justify-between pointer-events-auto transition-[padding] duration-300 ${scrolled ? 'py-3 sm:py-3.5' : 'py-5 sm:py-6'}`}>
         <div className="text-xl sm:text-2xl font-black text-white tracking-tighter flex items-center gap-2 sm:gap-2.5 drop-shadow-[0_0_20px_rgba(0,240,255,0.8)]">
           <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 shadow-[0_0_12px_#00F0FF] animate-pulse"></span>
           MEET <span className="text-cyan-400">//</span> PAVAGADHI
@@ -514,6 +528,7 @@ const Hero = () => {
           </div>
         )}
       </header>
+      </div>
     </section>
   );
 };

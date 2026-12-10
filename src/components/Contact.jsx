@@ -1,12 +1,12 @@
 import { useRef, useState, useEffect } from 'react';
 
-const Contact = () => {
+const Contact = ({ defaultService = '3D ANIMATION & RIGGING' }) => {
   const ref = useRef(null);
   
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    service: '3D ANIMATION & RIGGING',
+    service: defaultService,
     message: '',
     website_url_hp: '',
     permission: false
@@ -78,7 +78,7 @@ const Contact = () => {
 
       if (res.ok && data.success) {
         setSubmitted(true);
-        setFormData({ name: '', email: '', service: '3D ANIMATION & RIGGING', message: '', permission: false });
+        setFormData({ name: '', email: '', service: defaultService, message: '', website_url_hp: '', permission: false });
         setTimeout(() => {
           setSubmitted(false);
         }, 6000);
