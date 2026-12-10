@@ -99,7 +99,7 @@ export default async function handler(req, res) {
     const smtpHost = process.env.SMTP_HOST || 'smtp.gmail.com';
     const smtpPort = Number(process.env.SMTP_PORT) || 465;
     const smtpUser = process.env.SMTP_USER?.trim();
-    // Auto-strip spaces from App Password (e.g. "xxxx xxxx xxxx xxxx" -> "xxxxxxxxxxxxxxxx")
+    // Auto-strip spaces from Gmail App Passwords (Google displays them in groups of 4)
     const smtpPass = process.env.SMTP_PASS?.replace(/\s+/g, '').trim();
     const toEmail = process.env.TO_EMAIL?.trim() || 'haneypavagadhi1234@gmail.com';
 

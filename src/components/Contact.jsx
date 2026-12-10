@@ -1,6 +1,5 @@
-import React, { useRef, useState, useEffect } from 'react';
-import { motion } from 'framer-motion';
-import { playClickSFX, playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
+import { useRef, useState, useEffect } from 'react';
+import { playHoverSFX, playOpenHUDSFX } from '../utils/sfx';
 
 const Contact = () => {
   const ref = useRef(null);
