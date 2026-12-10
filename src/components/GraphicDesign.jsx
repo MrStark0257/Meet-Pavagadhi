@@ -37,7 +37,6 @@ const graphicFolders = [
     id: 'brand-campaigns',
     code: 'FOLDER 01',
     name: 'Brand Campaigns',
-    path: '~/graphics/brand-campaigns',
     tagline: 'Commercial Fashion, Beauty & F&B Campaigns',
     description: 'High-conversion retail sale banners, cosmetic launches, and lookbook ads engineered for Lakmé, Fabindia, AJIO & Pizza Hut.',
     accent: 'from-cyan-400 to-blue-500',
@@ -47,7 +46,6 @@ const graphicFolders = [
     id: 'posters-flyers',
     code: 'FOLDER 02',
     name: 'Posters & Flyers',
-    path: '~/graphics/posters-flyers',
     tagline: 'Events, Nightlife, Fitness & Travel Print Collateral',
     description: 'Print-ready A-series promotional posters and agency brochures combining custom lighting, layered typography, and thematic illustration.',
     accent: 'from-blue-400 to-indigo-500',
@@ -57,7 +55,6 @@ const graphicFolders = [
     id: 'social-creatives',
     code: 'FOLDER 03',
     name: 'Social Creatives',
-    path: '~/graphics/social-creatives',
     tagline: 'Healthcare & Corporate Hiring Feed Ads',
     description: 'Scroll-stopping 1:1 social media carousels and brand identity posts with mascot vectors, clean grid clarity, and strong CTAs.',
     accent: 'from-emerald-400 to-cyan-500',
@@ -67,7 +64,6 @@ const graphicFolders = [
     id: 'illustrations',
     code: 'FOLDER 04',
     name: 'Illustrations',
-    path: '~/graphics/illustrations',
     tagline: 'Custom Character Lineups & Editorial Environments',
     description: 'Widescreen narrative scenes featuring stylized multi-character design, architectural interior details, and educational storytelling.',
     accent: 'from-sky-400 to-indigo-400',
@@ -453,9 +449,6 @@ const GraphicDesign = () => {
                       </svg>
                       <span>{folder.code}</span>
                     </div>
-                    <span className="text-[10px] font-mono text-white/40 pb-1.5 hidden sm:inline">
-                      {folder.path}
-                    </span>
                   </div>
 
                   {/* Main Folder Vault Container */}
@@ -573,10 +566,8 @@ const GraphicDesign = () => {
                 </button>
 
                 <div className="flex items-center gap-2 text-white/50">
-                  <span>~/graphics</span>
-                  <span>/</span>
                   <span className="text-cyan-300 font-bold uppercase">
-                    {currentFolder ? currentFolder.id : 'all-files'}
+                    {currentFolder ? currentFolder.name : 'All Files'}
                   </span>
                   <span className="px-2 py-0.5 rounded bg-cyan-500/15 border border-cyan-400/30 text-[10px] text-cyan-200 font-bold">
                     {visibleWorks.length} ITEMS
