@@ -1,6 +1,9 @@
 import nodemailer from 'nodemailer';
 
-// Simple in-memory rate limiter (5 requests per 15 mins per IP)
+// Best-effort in-memory rate limiter (5 requests per 15 mins per IP).
+// Serverless instances do not share memory, so this only slows down a burst
+// hitting one warm instance; the real limit is a Vercel Firewall rate-limit
+// rule on /api/send-email.
 const rateLimitMap = new Map();
 const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const MAX_REQUESTS_PER_WINDOW = 5;
@@ -44,6 +47,27 @@ function sanitizeHtml(str = '') {
     .replace(/\//g, '&#x2F;');
 }
 
+// Services offered in the contact form (src/components/Contact.jsx)
+const ALLOWED_SERVICES = new Set([
+  '3D ANIMATION & RIGGING',
+  'FULL-STACK WEB DEV',
+  'GAME DEVELOPMENT',
+  'GRAPHIC DESIGN & VIDEO',
+]);
+
+// Only accept submissions sent by a browser from this site (production,
+// Vercel preview deployments of this project, or local development).
+function isAllowedOrigin(origin) {
+  if (!origin) return false;
+  try {
+    const { protocol, hostname } = new URL(origin);
+    if (hostname === 'localhost' || hostname === '127.0.0.1') return true;
+    return protocol === 'https:' && hostname.startsWith('meet-pavagadhi') && hostname.endsWith('.vercel.app');
+  } catch {
+    return false;
+  }
+}
+
 // Strip newlines to prevent Header Injection
 function stripNewlines(str = '') {
   return String(str).replace(/[\r\n]/g, ' ').trim();
@@ -55,8 +79,15 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: 'Method Not Allowed' });
   }
 
-  // 2. IP Rate Limiting
-  const clientIp = (req.headers['x-forwarded-for'] || req.socket?.remoteAddress || '127.0.0.1')
+  // 2. Same-site check: browsers always send Origin on a POST
+  if (!isAllowedOrigin(req.headers.origin)) {
+    return res.status(403).json({ error: 'Forbidden' });
+  }
+
+  // 3. IP Rate Limiting (x-real-ip is set by Vercel and cannot be spoofed by the client)
+  const clientIp = String(
+    req.headers['x-real-ip'] || req.headers['x-forwarded-for'] || req.socket?.remoteAddress || 'unknown'
+  )
     .split(',')[0]
     .trim();
 
@@ -68,31 +99,41 @@ export default async function handler(req, res) {
 
   const { name, email, service, message, website_url_hp } = req.body || {};
 
-  // 3. Honeypot Anti-Bot Trap (If filled out, pretend success without sending)
-  if (website_url_hp && website_url_hp.length > 0) {
+  // 4. Honeypot Anti-Bot Trap (If filled out, pretend success without sending)
+  if (website_url_hp) {
     return res.status(200).json({ success: true, message: 'Message sent successfully!' });
   }
 
-  // 4. Input Presence Validation
-  if (!name || !email || !message) {
+  // 5. Every field must be plain text
+  const isText = (v) => typeof v === 'string';
+  if (!isText(name) || !isText(email) || !isText(message) || (service !== undefined && !isText(service))) {
+    return res.status(400).json({ error: 'Invalid form data.' });
+  }
+
+  // 6. Input Presence Validation
+  if (!name.trim() || !email.trim() || !message.trim()) {
     return res.status(400).json({ error: 'Missing required fields' });
   }
 
-  // 5. Input Length Caps (Prevent Buffer Overflow / DoS payloads)
+  // 7. Input Length Caps (Prevent Buffer Overflow / DoS payloads)
   if (name.length > 100 || email.length > 100 || message.length > 3000) {
     return res.status(400).json({ error: 'Input payload exceeds maximum character limits.' });
   }
 
-  // 6. Strict Email Syntax Check
-  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  if (!emailRegex.test(email)) {
+  // 8. Email syntax: ordinary address characters only (no quotes, brackets or spaces)
+  const emailRegex = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
+  if (!emailRegex.test(email.trim())) {
     return res.status(400).json({ error: 'Invalid email address format.' });
   }
 
-  // 7. Sanitize all user inputs
+  // 9. Service must be one of the options in the form
+  const chosenService = ALLOWED_SERVICES.has(service) ? service : 'General Inquiry';
+
+  // 10. Sanitize all user inputs (everything placed in the email HTML is escaped)
   const safeName = sanitizeHtml(stripNewlines(name));
-  const safeEmail = stripNewlines(email);
-  const safeService = sanitizeHtml(stripNewlines(service || 'General Inquiry'));
+  const replyToEmail = stripNewlines(email);
+  const safeEmail = sanitizeHtml(replyToEmail);
+  const safeService = sanitizeHtml(chosenService);
   const safeMessage = sanitizeHtml(message);
 
   try {
@@ -140,8 +181,8 @@ export default async function handler(req, res) {
     const mailOptions = {
       from: `"Meet Pavagadhi Portfolio" <${smtpUser}>`,
       to: toEmail,
-      replyTo: safeEmail,
-      subject: `[Portfolio] Message from ${safeName} (${safeService})`,
+      replyTo: replyToEmail,
+      subject: `[Portfolio] Message from ${stripNewlines(name)} (${chosenService})`,
       html: `
         <div style="font-family: Arial, sans-serif; background-color: #050b17; color: #ffffff; padding: 24px; border-radius: 12px; border: 1px solid #00F0FF;">
           <h2 style="color: #00F0FF; margin-top: 0;">New message from your portfolio</h2>
