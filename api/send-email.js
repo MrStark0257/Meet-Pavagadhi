@@ -104,8 +104,9 @@ export default async function handler(req, res) {
     const toEmail = process.env.TO_EMAIL?.trim() || 'haneypavagadhi1234@gmail.com';
 
     if (!smtpUser || !smtpPass) {
-      return res.status(500).json({ 
-        error: 'SMTP credentials missing on server. Please check Vercel Environment Variables.'
+      console.error('SMTP credentials missing: set SMTP_USER and SMTP_PASS in Vercel Environment Variables.');
+      return res.status(500).json({
+        error: 'Message could not be sent right now. Please try again later or email me directly.'
       });
     }
 
@@ -160,9 +161,10 @@ export default async function handler(req, res) {
 
     return res.status(200).json({ success: true, message: 'Transmission dispatched successfully!' });
   } catch (error) {
+    // Full details stay in the Vercel logs; visitors only get a generic message
     console.error('SMTP Transmission Error:', error);
-    return res.status(500).json({ 
-      error: error.message || 'Failed to send email transmission. Please try again later.'
+    return res.status(500).json({
+      error: 'Message could not be sent right now. Please try again later or email me directly.'
     });
   }
 }

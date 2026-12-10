@@ -81,7 +81,7 @@ const Hero = () => {
     <section
       id="home"
       ref={sectionRef}
-      className="relative w-full min-h-screen bg-[#050505] text-white flex flex-col justify-between select-none overflow-hidden"
+      className="relative w-full min-h-screen bg-[#050505] text-white flex flex-col justify-between overflow-hidden"
     >
       <style>{`
         @keyframes marquee {

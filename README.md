@@ -1,16 +1,56 @@
-# React + Vite
+# Meet Pavagadhi | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of **Meet Pavagadhi**, founder of [Nexveda Technology](https://nexvedatechnology.com/), 3D animator and web developer based in Surat, India.
 
-Currently, two official plugins are available:
+**Live site:** https://meet-pavagadhi.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What's inside
 
-## React Compiler
+- **Hero, About, Expertise, Skills**: profile, experience timeline, software toolset and service areas
+- **Projects**: live client work (FETC, AuraVoyage, Verdora, Aether, Havenix, Atelier Vesper) with presentation mockups
+- **Graphic Design**: folder-style gallery of brand campaigns, posters, social creatives and illustrations with a lightbox
+- **Contact**: contact form that sends email through a serverless function, plus Calendly booking
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the ESLint configuration
+- [React 19](https://react.dev) + [Vite](https://vite.dev)
+- [Tailwind CSS 4](https://tailwindcss.com)
+- [GSAP](https://gsap.com) and [Framer Motion](https://motion.dev) for animation
+- [Nodemailer](https://nodemailer.com) in a Vercel serverless function (`api/send-email.js`)
+- Hosted on [Vercel](https://vercel.com) with Analytics and Speed Insights
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+```bash
+npm install
+npm run dev      # http://localhost:4000
+npm run build    # production build in dist/
+npm run lint
+```
+
+## Contact form setup
+
+The form posts to `/api/send-email`, which needs these environment variables (in Vercel, or in `.env.local` for `vercel dev`):
+
+| Variable | Description |
+|---|---|
+| `SMTP_USER` | Gmail address that sends the mail |
+| `SMTP_PASS` | Gmail [app password](https://myaccount.google.com/apppasswords) |
+| `TO_EMAIL` | Inbox that receives messages (optional) |
+| `SMTP_HOST`, `SMTP_PORT` | Only needed for a non-Gmail SMTP server |
+
+Never commit `.env.local`; it is already in `.gitignore`.
+
+## Project structure
+
+```
+api/send-email.js        Serverless contact form handler
+public/                  Favicon, share preview image, robots.txt, sitemap.xml
+src/components/          One component per page section
+src/assets/              Project mockups and graphic design work (WebP)
+src/utils/               Helpers (pauses off-screen animations for smooth scrolling)
+```
+
+---
+
+© Meet Pavagadhi. All rights reserved.

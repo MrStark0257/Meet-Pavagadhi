@@ -191,7 +191,7 @@ const Projects = () => {
   return (
     <section 
       id="projects" 
-      className="bg-[#02050b] w-full min-h-screen relative overflow-hidden py-28 px-4 sm:px-6 md:px-12 select-none"
+      className="bg-[#02050b] w-full min-h-screen relative overflow-hidden py-28 px-4 sm:px-6 md:px-12"
     >
       {/* Background Matrix Grid */}
       <div 

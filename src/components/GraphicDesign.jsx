@@ -354,7 +354,7 @@ const GraphicDesign = () => {
   return (
     <section
       id="graphics"
-      className="bg-[#030712] w-full relative overflow-hidden py-28 px-4 sm:px-6 md:px-12 select-none border-t border-white/5"
+      className="bg-[#030712] w-full relative overflow-hidden py-28 px-4 sm:px-6 md:px-12 border-t border-white/5"
     >
       {/* Subtle Background Blueprint Grid */}
       <div

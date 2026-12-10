@@ -124,7 +124,7 @@ const Skills = () => {
     <section 
       id="skills"
       ref={sectionRef} 
-      className="relative w-full h-screen bg-[#030712] text-white overflow-hidden flex items-center justify-center perspective-[1200px] select-none"
+      className="relative w-full h-screen bg-[#030712] text-white overflow-hidden flex items-center justify-center perspective-[1200px]"
     >
       {/* Background Matrix/Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-blue-600/10 rounded-full blur-[200px] pointer-events-none z-0" />
