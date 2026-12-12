@@ -5,6 +5,7 @@ import auraVoyageImg from '../assets/projects/auravoyage-presentation.webp';
 import verdoraImg from '../assets/projects/verdora-presentation.webp';
 import aetherImg from '../assets/projects/aether-presentation.webp';
 import havenixImg from '../assets/projects/havenix-presentation.webp';
+import lumaImg from '../assets/projects/luma-presentation.webp';
 
 export const projectsData = [
   {
@@ -27,6 +28,29 @@ export const projectsData = [
     ],
     liveUrl: 'https://fetc.in/',
     year: '2024'
+  },
+  {
+    id: 'luma-refreshment',
+    slug: 'luma',
+    title: 'LUMA Refreshment Spectrum',
+    category: 'E-Commerce',
+    subtitle: 'Drinks shop where every product is a live 3D model',
+    badge: 'LIVE 3D DEMO',
+    clientTag: '2026 • DEMO PROJECT',
+    description: 'A 3D drinks shop for a made-up brand, built with React 19, TypeScript and Three.js. All 31 drinks (sodas, juices, energy drinks, iced tea, mocktails and more) are 3D models made in code, with labels drawn live in the browser.',
+    fullDescription: 'LUMA is a demo shop for a made-up drinks brand. There are no downloaded 3D files: every can, bottle, cup and glass is built in code, and each label (name, flavour, nutrition panel, barcode) is drawn on the fly from the product data. The liquid stays level when a drink tilts and fizzy drinks get rising bubbles. On the home page, a bottle pours into a glass as you scroll. In the Mix Lab you pick a base and up to three flavours and watch your drink build in 3D. The shop has filters, quick view, compare, favourites and a bag with a demo checkout. There is no backend: the bag and favourites are saved in your browser. Built with React 19, TypeScript, Three.js and Vite 8.',
+    image: lumaImg,
+    tags: ['React 19', 'TypeScript', 'Three.js', 'Vite 8', 'WebGL', 'Responsive'],
+    highlights: [
+      '31 drinks as live 3D models, made in code with no downloaded files',
+      'Labels, nutrition panels and barcodes drawn live from the product data',
+      'Scroll story: a bottle tips and fills a glass as you scroll',
+      'Mix Lab to build your own drink in 3D, with its own name, label and price',
+      'Shop with filters, compare, favourites, bag and a demo checkout',
+      'Works without WebGL too, using SVG drawings instead'
+    ],
+    liveUrl: 'https://mrstark0257.github.io/luma-refreshment/',
+    year: '2026'
   },
   {
     id: 'auravoyage-platform',

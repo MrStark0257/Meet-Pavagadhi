@@ -215,7 +215,8 @@ const Projects = () => {
               </motion.div>
             ))}
 
-            {/* Coming Soon Card */}
+            {/* Coming Soon Card: only fills a gap in the 3-column grid */}
+            {filteredProjects.length % 3 !== 0 && (
             <motion.div
               layout
               initial={{ opacity: 0, y: 20 }}
@@ -246,6 +247,7 @@ const Projects = () => {
                 START A PROJECT →
               </a>
             </motion.div>
+            )}
           </AnimatePresence>
         </motion.div>
 
